@@ -67,34 +67,6 @@ engine's facing-away alert and Eq. (7) score separate the units drawn facing awa
 primary track when a second person is in view, and that the generator reproduces `data/sample/` exactly. It also runs
 the tests for the three defects corrected after the original analysis (described in the article's supplement).
 
-## Rebuilding the article's tables and figures
-
-```bash
-uv run python scripts/rebuild_paper_outputs.py
-```
-
-This writes to `outputs/paper/` and then checks the result against the article. Every number in
-`results/expected_values.csv` must match, and every rebuilt table must hold the same numbers as the article's table
-in `results/reference/`.
-
-Rebuilt from the public files:
-- Tables 1 to 3 and the full in-domain, held-out and deferral tables;
-- Supplementary Tables S1 to S29;
-- Figures 1 to 3 and Supplementary Figures S1 to S5.
-
-The tables and figures are numbered as in the authors' reference copy of the article (`results/reference/`); a journal
-version may number or group them differently, but the values are the same.
-
-Panel 2b in the article shows the study camera's predicted masks on a person-free camera frame. Here it shows the
-schematic structure of the synthetic sample, because no camera frame or study mask is included.
-
-Not rebuilt without the non-public data:
-- Figure 4, which shows two participants' skeletons;
-- `results/paper_metrics.json` itself, which is computed from unit-level predictions and labels;
-- any model training or scoring on the study data.
-
-The modules for those steps are included; the docstring at the top of each module says what it reads and writes.
-
 ## Repository layout
 
 ```
