@@ -1,0 +1,22 @@
+\begin{table}[h!]
+\centering\scriptsize
+\caption{Conformal calibration sets}\label{calibsets}
+\begin{tabular}{@{}lccccl@{}}
+\toprule
+Model & Units & High risk & Time blocks & Share of training part & Conformal calibration set\\
+\midrule
+Fold 1 & 292 & 36 & 5 & 19 \% of 1,515 & dedicated blocks\\
+Fold 2 & 264 & 34 & 3 & 17 \% of 1,525 & dedicated blocks\\
+Fold 3 & 386 & 48 & 2 & 25 \% of 1,523 & dedicated blocks\\
+Fold 4 & 401 & 48 & 6 & 28 \% of 1,446 & dedicated blocks\\
+Fold 5 & 203 & 30 & 6 & 16 \% of 1,283 & dedicated blocks\\
+held out Tractor A door camera & 383 & 37 & 14 &  & dedicated blocks\\
+held out Tractor B door camera & 329 & 34 & 12 &  & dedicated blocks\\
+held out Tractor A in-cab camera & 394 & 48 & 14 &  & dedicated blocks\\
+held out Tractor B in-cab camera & 235 & 46 & 7 &  & dedicated blocks\\
+trained on tractor A & 243 & 32 & 5 &  & dedicated blocks\\
+trained on tractor B & 13 & 0 & 1 &  & inner-validation set (fallback)\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize Blocks drawn in a fixed random order from the training part (blocks larger than 20 \% of it skipped) until at least 15 \% of its units and at least 30 high-risk units were reached; held-out models draw them from the training cameras or tractor. For the model trained on tractor B the eligible blocks held only 13 units and no high-risk unit (the row gives that attempt), so its inner-validation set served as conformal calibration set.\end{minipage}
+\end{table}

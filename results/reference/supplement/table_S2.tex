@@ -1,0 +1,19 @@
+\begin{table}[h!]
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\caption{Instance-segmentation model comparison (steps, left railing, right railing)}\label{sp1}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Candidate & Mask AP, held-out sessions [95 \% CI] & AP50 & AP stairs & AP left rail & AP right rail & Mask AP, test folder & In best CI (test) & ms per frame & Parameters (M)\\
+\midrule
+YOLO26-m & 0.444 [0.315, 0.572] & 0.695 & 0.581 & 0.456 & 0.295 & 0.575 & yes & 7.5 & 23.5\\
+YOLO26-s & 0.431 [0.270, 0.593] & 0.681 & 0.553 & 0.437 & 0.304 & 0.556 & yes & 6.5 & 10.4\\
+YOLO11-m & 0.420 [0.225, 0.615] & 0.674 & 0.517 & 0.466 & 0.277 & 0.556 & yes & 7.1 & 22.3\\
+RF-DETR-Seg-S & 0.425 [0.279, 0.571] & 0.691 & 0.545 & 0.441 & 0.289 & 0.555 & yes & 39.4 & 34.6\\
+RF-DETR-Seg-M & 0.404 [0.254, 0.553] & 0.663 & 0.479 & 0.435 & 0.296 & 0.550 & yes & 31.2 & 36.5\\
+YOLO11-s (chosen) & 0.400 [0.206, 0.594] & 0.657 & 0.463 & 0.434 & 0.303 & 0.540 & yes & 6.0 & 10.1\\
+Mask DINO R50 & 0.434 [0.306, 0.563] & 0.701 & 0.498 & 0.504 & 0.301 & 0.533 & yes & 145.0 & 52.0\\
+Mask2Former Swin-L & 0.386 [0.283, 0.489] & 0.676 & 0.493 & 0.427 & 0.238 & 0.483 & no & 145.1 & 215.5\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize All candidates fine-tuned from COCO weights. The chosen model refitted on all 283 development frames scored 0.595 on the test folder. Held-out sessions: mean over the five session-grouped validation folds of the 283 development frames with 95 \% t-interval (AP50 and per-class AP: fold means). Test folder: mean of the five fold models on the 37 test frames, which share both their recording sessions with the development frames; the selection rule ranked on these values (fastest candidate inside the best candidate's 95 \% interval), although the plan reserved the test folder. Latency: end-to-end median at batch 1, faster precision, laptop GPU (Section \ref{secsel}).\end{minipage}
+\end{table}

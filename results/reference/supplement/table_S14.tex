@@ -1,0 +1,22 @@
+\begin{table}[h!]
+\centering\scriptsize
+\caption{Fifth amendment (exploratory, post hoc): ST-GCN-style skeleton baseline on the 17 keypoints}\label{stgcn}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+System or set & PR-AUC [95 \% CI] & AUROC & Seeds / minus temporal model\\
+\midrule
+ST-GCN-style skeleton model & 0.764 [0.704, 0.821] & 0.884 & 0.764, 0.751, 0.755\\
+Temporal model & 0.833 [0.783, 0.891] & 0.896 & —\\
+Gradient boosting & 0.831 [0.754, 0.874] & 0.933 & —\\
+Skeleton model minus temporal model & $-$0.069 [$-$0.145, $-$0.017] &  & \\
+Skeleton model minus gradient boosting & $-$0.067 [$-$0.114, $-$0.001] &  & \\
+Held out: tractor A door camera & 0.840 [0.777, 0.915] & 0.913 & $-$0.055 [$-$0.103, $-$0.017]\\
+Held out: tractor B door camera & 0.945 [0.886, 0.975] & 0.987 & $-$0.013 [$-$0.048, +0.020]\\
+Held out: tractor A in-cab camera & 0.521 [0.200, 0.657] & 0.672 & $-$0.198 [$-$0.377, $-$0.102]\\
+Held out: tractor B in-cab camera & 0.548 [0.452, 0.785] & 0.880 & $-$0.202 [$-$0.311, +0.008]\\
+Trained on A, scored on B & 0.646 [0.570, 0.855] & 0.918 & $-$0.121 [$-$0.175, +0.044]\\
+Trained on B, scored on A & 0.718 [0.525, 0.776] & 0.811 & $-$0.082 [$-$0.181, $-$0.051]\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize Development pool: pooled first-seed values with 95 \% cluster-bootstrap intervals over time blocks, paired differences on the same units; corrected resampled t-test of the skeleton model against the temporal model on fold means p = 0.512 (outside the Holm family). Held-out sets: per-split search on each split's own training data, scored once under the fifth amendment; differences against the temporal model of the fourth amendment (same per-split search). Section \ref{seccmp}.\end{minipage}
+\end{table}

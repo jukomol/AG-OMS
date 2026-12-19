@@ -1,0 +1,11 @@
+# Group-aware splits (cabaccess.evaluation.splits). Frozen once written to data/splits/.
+seed: 20261013
+n_folds: 5                   # P1: StratifiedGroupKFold over cross-camera time blocks, stratified on the binary label
+inner_folds: 4               # inner StratifiedGroupKFold over blocks inside each training part; first fold = inner validation
+block_gap_s: 10.0            # a new cross-camera block starts after ≥ 10 s without any labelled unit (overlap groups are never split)
+min_high_per_fold: 10        # folds below this are flagged; pooled out-of-fold values lead
+protocols:
+  P1: "development CV: 5 block-grouped folds on the development pool (core units outside the fixed test set's blocks); drives model selection"
+  P2: "cross-tractor hold-out: train on one tractor's session clusters, test once on the other's (A → B, B → A); nested selection inside the training tractor"
+  P3: "session-sharing fixed test set: the 63 labelled whole climbs of an earlier development stage, scored once; declared not session/operator-disjoint"
+v4_test_margin_s: 0.0        # a unit overlapping a fixed-test block's time span is a fixed-test unit (straddlers are kept out of training and out of the test set)

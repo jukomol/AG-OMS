@@ -1,0 +1,16 @@
+{
+  "title": "cabaccess: code for A Geometric Pose-Feature Pipeline for Tractor Cab-Access Safety Monitoring and Its Evaluation Across Cameras and Machines",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {"name": "Uddin, Jahir", "affiliation": "University of Nebraska Medical Center"},
+    {"name": "Lowndes, Bethany", "affiliation": "University of Nebraska Medical Center"},
+    {"name": "Yoder, Aaron", "affiliation": "University of Nebraska Medical Center"}
+  ],
+  "description": "Code for a camera-based monitor of tractor cab access: a geometric feature layer on pose and mask outputs, a rule engine, gradient boosting and a temporal model, and their evaluation across cameras and machines. It includes 20 synthetic sample units and the aggregate results that rebuild the article's tables and figures.",
+  "license": "AGPL-3.0-or-later",
+  "keywords": ["computer vision", "pose estimation", "instance segmentation", "agricultural machinery", "operator safety", "domain shift", "conformal prediction"],
+  "related_identifiers": [
+    {"identifier": "[[ARTICLE DOI]]", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

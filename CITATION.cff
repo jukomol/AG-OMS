@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "cabaccess: code for A Geometric Pose-Feature Pipeline for Tractor Cab-Access Safety Monitoring and Its Evaluation Across Cameras and Machines"
+version: 1.0.0
+doi: "10.5281/zenodo.25080654"
+repository-code: "https://github.com/jukomol/AG-OMS"
+authors:
+  - family-names: Uddin
+    given-names: Jahir
+    affiliation: "Department of Environmental, Agricultural, and Occupational Health, College of Public Health, University of Nebraska Medical Center, Omaha, Nebraska, USA"
+    orcid: ""
+  - family-names: Lowndes
+    given-names: Bethany
+    affiliation: "Department of Neurological Sciences, University of Nebraska Medical Center, Omaha, Nebraska, USA"
+    orcid: ""
+  - family-names: Yoder
+    given-names: Aaron
+    affiliation: "Department of Environmental, Agricultural, and Occupational Health, College of Public Health, University of Nebraska Medical Center, Omaha, Nebraska, USA"
+    orcid: ""
+preferred-citation:
+  type: article
+  title: "A Geometric Pose-Feature Pipeline for Tractor Cab-Access Safety Monitoring and Its Evaluation Across Cameras and Machines"
+  authors:
+    - family-names: Uddin
+      given-names: Jahir
+    - family-names: Lowndes
+      given-names: Bethany
+    - family-names: Yoder
+      given-names: Aaron
+  journal: "[[JOURNAL]]"
+  doi: "[[ARTICLE DOI]]"

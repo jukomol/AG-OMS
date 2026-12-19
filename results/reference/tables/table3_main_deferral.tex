@@ -1,0 +1,34 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Verdict deferral: in-domain coverage and error, and high-risk coverage on the held-out sets.}
+\label{tab:deferral}
+
+\begin{minipage}[t]{0.47\textwidth}\centering
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{A. Development pool}}\\
+Analysis & \shortstack{Coverage,\\all} & \shortstack{Coverage,\\high risk} & \shortstack{Single-label\\rate} & Error\\
+\midrule
+Original: marginal set & — & — & 0.885 & 0.050\\
+Corrected: marginal set & 0.844 & 0.741 & 0.924 & 0.088\\
+Corrected: class-conditional set & 0.839 & 0.944 & 0.698 & 0.231\\
+No deferral, 0.5 boundary & — & — & 1.000 & 0.109\\
+No deferral, frozen threshold & — & — & 1.000 & 0.211\\
+\bottomrule
+\end{tabular}\end{minipage}\hfill
+\begin{minipage}[t]{0.5\textwidth}\centering
+\begin{tabular}{@{}lrccc@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{B. Held-out sets (marginal / class-conditional)}}\\
+Held-out set & Units & \shortstack{Coverage,\\high risk} & Error & \shortstack{Error, no\\deferral (0.5)}\\
+\midrule
+Tractor A, door & 652 & 0.781 / 0.969 & 0.045 / 0.063 & 0.063\\
+Tractor B, door & 371 & 0.836 / 1.000 & 0.025 / 0.018 & 0.032\\
+Tractor A, in-cab & 526 & 0.500 / 0.872 & 0.080 / 0.211 & 0.099\\
+Tractor B, in-cab & 560 & 0.667 / 0.783 & 0.063 / 0.103 & 0.116\\
+Trained on A, on B & 944 & 0.925 / 1.000 & 0.127 / 0.222 & 0.143\\
+Trained on B, on A & 1,178 & 0.556 / 0.757 & 0.063 / 0.092 & 0.075\\
+\bottomrule
+\end{tabular}\end{minipage}
+\par\vspace{2pt}{\scriptsize Temporal model, first seed, nominal coverage 0.90 (original: $\alpha$ = 0.15, set so that about 0.90 of units receive a verdict). Original: the pre-specified analysis calibrated fold k on the other folds' out-of-fold predictions; corrected (post hoc): conformal calibration blocks held out of training. Class-conditional: separate quantiles per class. Error: among issued verdicts (empty and double sets defer). Held-out models: TCN configuration; the model trained on B used its inner-validation set for calibration. Full table: Supplementary Table \ref{S-deffull}.}
+\end{table*}

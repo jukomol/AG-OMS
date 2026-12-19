@@ -1,0 +1,50 @@
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Field data, camera views, unit counts and rater reliability.}
+\label{tab:data}
+
+\begin{tabular}{@{}p{0.2\textwidth}p{0.76\textwidth}@{}}
+\toprule
+\multicolumn{2}{@{}l}{\textbf{A. Recording and cameras}}\\
+\midrule
+Recording & one day, 11:02–12:57, inside a machine shed at ENREEC; two production tractors (A, B); uncoached, repeated entries and exits\\
+Operators & 7 volunteers (6 male, 1 female), aged 27–65, from novice to experienced farmers, of varied height and body shape; per-unit identity only as two appearance groups\\
+Door camera (each tractor) & Reolink Argus 4 Pro dual-lens panoramic camera, 5120 $\times$ 1440 pixels, $\sim$180$^{\circ}$ field of view, mounted at the door\\
+In-cab camera (each tractor) & Logitech Mevo, 76$^{\circ}$ field of view, facing the door; on tractor B, railings visible in the view but removed by the sequence-consensus mask step\\
+Footage & 2.07 h summed across the 60 camera sequences, decimated to 10 frames/s; 15 per-camera recording sessions; 74,542 frames, 58,796 with a detected person\\
+Units & 2,000 clips of 3.1 s (31 frames) labeled by the rater (the first author) at the riskiest moment of the person on the access path + 122 whole climbs (median 5.7 s) labeled by the same rater on an episode dashboard = 2,122 units, 347 high risk (16.4 \%)\\
+People in view & 1,503 of 2,122 units have two or more people in view in some frame; labels follow the person on the access path and the rule engine follows one primary track per unit\\
+Events & 934 units belong to 190 distinct physical climbs (72 with a high-risk unit); all units fall into 254 groups of time-overlapping units\\
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}
+
+\begin{tabular}{@{}lrrrccc@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textbf{B. Units per camera position}}\\
+Camera position & Units & High risk & High-risk share (\%) & Contact agreement & Contact $\kappa$ & \shortstack{Railing masks\\after consensus}\\
+\midrule
+Tractor A door camera & 652 & 128 & 19.6 & 0.74 & 0.23 & yes\\
+Tractor B door camera & 371 & 73 & 19.7 & 0.50 & 0.04 & yes\\
+Tractor A in-cab camera & 526 & 86 & 16.3 & 0.65 & 0.18 & yes\\
+Tractor B in-cab camera & 560 & 60 & 10.7 & 0.20 & 0.00 & none (removed)\\
+Second door-camera position, tractor B & 13 & 0 & 0.0 & 1.00 (3 frames) & — & yes\\
+All units & 2,122 & 347 & 16.4 & 0.55 & 0.14 & \\
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}
+
+\begin{tabular}{@{}lrccc@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{C. Label reliability: same-rater agreement across two labeling procedures}}\\
+Comparison & $n$ & Binary $\kappa$ & PABAK & Three-level $\kappa$\\
+\midrule
+Same rater, climb dashboard (first save) vs clip-derived label & 92 climbs & 0.79 [0.62, 0.93] & 0.80 & 0.59\\
+Same rater, non-blind single frames vs blind clips & 46 clips & 0.74 & 0.78 & 0.69\\
+\bottomrule
+\end{tabular}
+
+\begin{minipage}{0.97\textwidth}\vspace{2pt}\scriptsize Contact agreement: single-view contact estimate vs hand count (three or more contacts vs fewer), 257 development frames. Reliability: all risk labels are one rater's; same-rater agreement across two labeling procedures; 95 \% cluster-bootstrap interval over time blocks; the 92 climbs come from three dashboard queues, not one random sample. PABAK: prevalence-adjusted bias-adjusted kappa. Railing masks after consensus: on the tractor B in-cab camera the railings are annotated and detected frame by frame, but no pixel reached the 50 \% vote of the sequence-consensus step. Cohort reconciliation and the development pool: Supplementary Section \ref{S-seccohort}.\end{minipage}
+\end{table*}

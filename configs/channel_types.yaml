@@ -1,0 +1,58 @@
+_note: Channels that are indicator flags by construction (values in {0, 1} on every frame, checked by
+  cabaccess.training.data at load time). Under the corrected input coding ('d1') they are passed through unstandardized;
+  continuous channels are z-scored with training statistics and dropped from the model input when their training
+  standard deviation is below 1e-8.
+binary:
+- LH_contact
+- LH_hidden
+- RH_contact
+- RH_hidden
+- LF_contact
+- LF_hidden
+- LF_on_stairs
+- LF_footprint
+- RF_contact
+- RF_hidden
+- RF_on_stairs
+- RF_footprint
+- facing_readable
+- facing_out
+- head_away
+- feet_from_kp
+- v_known
+- airborne
+- on_structure
+- on_steps
+- at_door
+- in_cab
+- on_ground
+- in_descent_band
+- detected
+- track_switch
+- masks_reliable
+- torso_measured
+- eng_available
+- eng_is_primary
+- eng_risk_LOW
+- eng_risk_MEDIUM
+- eng_risk_HIGH
+- eng_rule_R1_no_person
+- eng_rule_R2_off_structure
+- eng_rule_R3_torso_away
+- eng_rule_R4_head_away
+- eng_rule_R5_lt3_contacts
+- eng_rule_R6_compliant
+- eng_ctx_ON_GROUND
+- eng_ctx_APPROACHING
+- eng_ctx_ON_STEPS
+- eng_ctx_AT_DOOR
+- eng_ctx_IN_CAB
+- eng_contact_LH
+- eng_contact_RH
+- eng_contact_LF
+- eng_contact_RF
+- eng_occluded_LH
+- eng_occluded_RH
+- eng_occluded_LF
+- eng_occluded_RF
+- eng_hand_in_door_zone

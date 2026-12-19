@@ -1,0 +1,27 @@
+\begin{table}[h!]
+\centering\scriptsize
+\caption{Deployable per-camera normalization: statistics of the held-out camera from its unlabeled footage only}\label{a8}
+\begin{tabular}{@{}clcccc@{}}
+\toprule
+Footage requested (min) & Held-out camera & Unlabeled-footage statistics & Footage used (min) & Labeled-unit statistics & No per-camera statistics\\
+\midrule
+1 & Tractor A door camera & 0.914 & 1.02 & 0.915 & 0.909\\
+1 & Tractor B door camera & 0.918 & 0.10 & 0.951 & 0.914\\
+1 & Tractor A in-cab camera & 0.550 & 1.00 & 0.667 & 0.700\\
+1 & Tractor B in-cab camera & 0.142 & 1.00 & 0.761 & 0.698\\
+2 & Tractor A door camera & 0.918 & 2.00 & 0.915 & 0.909\\
+2 & Tractor B door camera & 0.918 & 0.10 & 0.951 & 0.914\\
+2 & Tractor A in-cab camera & 0.598 & 2.00 & 0.667 & 0.700\\
+2 & Tractor B in-cab camera & 0.149 & 2.00 & 0.761 & 0.698\\
+5 & Tractor A door camera & 0.917 & 2.05 & 0.915 & 0.909\\
+5 & Tractor B door camera & 0.918 & 0.10 & 0.951 & 0.914\\
+5 & Tractor A in-cab camera & 0.658 & 5.00 & 0.667 & 0.700\\
+5 & Tractor B in-cab camera & 0.133 & 5.00 & 0.761 & 0.698\\
+all & Tractor A door camera & 0.917 & 2.05 & 0.915 & 0.909\\
+all & Tractor B door camera & 0.918 & 0.10 & 0.951 & 0.914\\
+all & Tractor A in-cab camera & 0.639 & 8.70 & 0.667 & 0.700\\
+all & Tractor B in-cab camera & 0.146 & 6.28 & 0.761 & 0.698\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize Statistics of the training cameras from their training units (labels unused); the held-out camera's statistics from unlabeled footage at least 10 s from every labeled unit, first minutes in time order; requested amounts above the available footage use all of it (tractor B door camera: about 0.1 min available). Reference columns: per-camera normalization with statistics of the held-out camera's labeled units (transductive) and the temporal model without per-camera statistics, both seed 0 (Table \ref{oodfull}). Continuous channels constant in the unlabeled footage but varying in the labeled units, which the corrected coding maps to 0 on that camera, and the median absolute shift of channel means between footage and labeled units in labeled-unit standard deviations: Tractor A door camera: none (median |mean shift| 0.46 SD); Tractor B door camera: n\_persons, eng\_grip\_L, eng\_grip\_R (median |mean shift| 0.41 SD); Tractor A in-cab camera: none (median |mean shift| 0.10 SD); Tractor B in-cab camera: LF\_dist, RF\_dist, eng\_risk\_ordinal, eng\_overlap\_stairs, eng\_overlap\_door\_zone, eng\_door\_zone\_cover, eng\_height\_above\_lowest\_step (median |mean shift| 0.53 SD). Channel names: n\textbackslash{}\_persons, number of people in view; eng\textbackslash{}\_grip\textbackslash{}\_L/R, the rule engine's left/right hand-grip outputs.\end{minipage}
+\end{table}

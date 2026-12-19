@@ -1,0 +1,52 @@
+# Training protocol of the learned systems (cabaccess.training.cv).
+seeds: [0, 1, 2]
+max_len: 600                 # 60 s at 10 Hz; longer episodes are centre-cropped, shorter ones padded
+batch_size: 32
+max_epochs: 80
+patience: 12                 # early stopping on inner-validation AUPRC
+lr: 3.0e-4
+weight_decay: 0.05
+grad_clip: 1.0
+pos_weight_cap: 10.0         # class-weighted BCE: pos_weight = n_neg / n_pos of the inner training part, capped
+imbalance: class_weighted_bce   # class_weighted_bce | focal | class_balanced
+focal_gamma: 2.0
+aux_weight: 0.3              # auxiliary heads: three-class unit label (CE), per-frame contact count (CE, 5-way), per-frame engine-violation flag (BCE)
+recall_target: 0.90          # decision threshold = largest threshold reaching this High recall on the calibrated inner validation
+optuna_trials: 20            # per model family per outer fold, inner split only; 0 = fixed defaults (pilots)
+encoders:                    # widths chosen for ≈ 0.25 M parameters each (logged per run)
+  tcn:         {d_model: 96,  n_blocks: 4, kernel: 3, dropout: 0.2}
+  gru:         {d_model: 64,  n_layers: 1, dropout: 0.2}
+  transformer: {d_model: 96,  n_layers: 2, n_heads: 4, dropout: 0.2}
+  b2:          {d_model: 128, n_layers: 4, n_heads: 4, dropout: 0.2}    # the episode Transformer of the last development stage (pre-norm)
+  stgcn:       {d_model: 64,  n_blocks: 3, kernel: 9, dropout: 0.2}    # amendment 5 (exploratory, post hoc): ST-GCN-style skeleton baseline on the 17 keypoints
+  motionbert_frozen: {d_model: 96, variant: release, finetune: false, dropout: 0.2}   # pretrained motion encoder (Apache-2.0), backbone frozen
+  motionbert_ft:     {d_model: 96, variant: release, finetune: true,  dropout: 0.2}   # backbone fine-tuned at 0.1 × LR
+augment:
+  temporal_crop_min: 0.8
+  speed: [0.8, 1.2]
+  rot_deg: 10.0
+  scale: 0.1
+  kp_dropout: 0.1
+  flip: true
+systems:                     # name → settings (encoder, pooling, aux heads, channel groups dropped, extras)
+  B2:        {encoder: b2,          pooling: attention, aux: false, drop_groups: []}
+  B4_tcn:    {encoder: tcn,         pooling: mean,      aux: false, drop_groups: []}
+  B4_gru:    {encoder: gru,         pooling: mean,      aux: false, drop_groups: []}
+  B4_tr:     {encoder: transformer, pooling: mean,      aux: false, drop_groups: []}
+  B5_tcn:    {encoder: tcn,         pooling: attention, aux: true,  drop_groups: []}
+  B5_gru:    {encoder: gru,         pooling: attention, aux: true,  drop_groups: []}
+  B5_tr:     {encoder: transformer, pooling: attention, aux: true,  drop_groups: []}
+  abl_mean:  {encoder: tcn,         pooling: mean,      aux: true,  drop_groups: []}
+  abl_noaux: {encoder: tcn,         pooling: attention, aux: false, drop_groups: []}
+  abl_noeng: {encoder: tcn,         pooling: attention, aux: true,  drop_groups: [engine]}
+  abl_pose:  {encoder: tcn,         pooling: attention, aux: true,  drop_groups: [contact, engine]}
+  abl_nokp:  {encoder: tcn,         pooling: attention, aux: true,  drop_groups: [keypoints]}   # view-invariant channel set: derived channels only (pilot)
+  B5:        {encoder: chosen,      pooling: attention, aux: true,  drop_groups: []}   # temporal model: encoder family = per-fold winner of the B5 tuning
+  B4:        {encoder: chosen,      pooling: mean,      aux: false, drop_groups: []}   # same family and tuned hyper-parameters as B5, mean pooling, no auxiliary heads
+  B6:        {encoder: chosen,      pooling: attention, aux: true,  drop_groups: [], pretrained: true}   # B5 + masked-channel pretraining (src/train/pretrain.py), encoder fine-tuned
+  A_cam:     {encoder: chosen,      pooling: attention, aux: true,  drop_groups: []}   # camera-adaptation variants = B5 + normalization flags (--std-per-camera / --norm-groups / --unit-norm / --mount-mix)
+  A_noq:     {encoder: chosen,      pooling: attention, aux: true,  drop_groups: [quality]}   # camera adaptation, post hoc: the quality group carries the mount shift, so drop it (inductive)
+  kp_only:   {encoder: chosen,      pooling: attention, aux: true,  drop_groups: [contact, facing, kinematics, context, quality, engine]}   # third amendment (exploratory): proposed encoder on the 51 keypoint channels only
+  stgcn:     {encoder: stgcn,       pooling: mean,      aux: false, drop_groups: [contact, facing, kinematics, context, quality, engine]}   # amendment 5 (exploratory, post hoc): standard end-to-end skeleton model, keypoints only, global average pooling
+  B5_mb_frozen: {encoder: motionbert_frozen, pooling: attention, aux: true, drop_groups: []}
+  B5_mb_ft:     {encoder: motionbert_ft,     pooling: attention, aux: true, drop_groups: []}

@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\caption{Pre-specified evidence rule for the camera-adaptation variants (corrected coding).}
+\label{rule}
+
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Variant & \shortstack{Gap on Tractor B\\in-cab camera closed} & \shortstack{No in-domain\\loss} & \shortstack{Direction holds on both\\cross-tractor hold-outs\\($\Delta$ vs temporal model, A$\to$B / B$\to$A)} & Rule\\
+\midrule
+Per-camera normalization & yes & yes & no ($-$0.024 / $-$0.008) & not met\\
+Per-camera normalization, pose channels only & yes & yes & no (+0.055 / $-$0.025) & not met\\
+Camera-mixing augmentation & yes & yes & no (+0.006 / $-$0.015) & not met\\
+Within-clip normalization & yes & yes & yes (+0.018 / +0.014) & met (letter only; intervals include 0)\\
+Pose-only normalization and camera mixing & yes & no & not scored (failed part 2) & not met\\
+Without quality channels (post hoc) & yes & yes & no ($-$0.169 / $-$0.022) & not met\\
+With clipped inputs (post hoc) & yes & yes & no ($-$0.033 / $-$0.008) & not met\\
+\bottomrule
+\end{tabular}
+\begin{minipage}{0.98\textwidth}\vspace{2pt}\scriptsize Pre-specified evidence rule (amendment 1) applied under the corrected coding. Part 1 = the held-out in-cab camera of tractor B scores within the gradient-boosting interval, part 2 = no in-domain loss (the 95 \% interval of variant minus temporal model in Supplementary Table \ref{cvfull} reaches zero or above), part 3 = variant minus temporal model $\geq$ 0 on both cross-tractor directions (seed 0); under the corrected coding the temporal model itself passes part 1 and part 3 is met by any non-negative difference on one seed, so the rule no longer separates the variants and no input-coding variant is recommended.\end{minipage}
+\end{table*}

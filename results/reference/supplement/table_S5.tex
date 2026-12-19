@@ -1,0 +1,16 @@
+\begin{table}[h!]
+\centering\scriptsize
+\caption{Single-view contact (three or more contacts vs fewer) by segmenter, against hand counts (post hoc, exploratory)}\label{contactseg}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Camera & Frames & Paper pipeline: agreement / $\kappa$ & YOLO11-s out-of-fold & YOLO26-m out-of-fold\\
+\midrule
+All cameras & 257 & 0.553 / 0.14 & 0.623 / 0.14 & 0.669 / 0.20\\
+Tractor A door camera & 89 & 0.742 / 0.23 & 0.697 / 0.18 & 0.730 / 0.21\\
+Tractor B door camera & 54 & 0.500 / 0.04 & 0.407 / $-$0.06 & 0.426 / $-$0.05\\
+Tractor A in-cab camera & 52 & 0.654 / 0.18 & 0.500 / 0.10 & 0.673 / 0.29\\
+Tractor B in-cab camera & 59 & 0.203 / 0.00 & 0.814 / 0.41 & 0.780 / 0.30\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize Development frames with a hand count. Paper pipeline: the frozen keypoints and sequence-consensus masks of the refitted segmenter (partly in-sample). On the tractor B in-cab camera these consensus masks contain no railing, although the railings are annotated and detected frame by frame (Section \ref{secval}); the out-of-fold per-frame masks keep them. Out-of-fold: per-frame masks of the session-held-out segmentation fold models (score $\geq$ 0.25), same keypoints and thresholds (hand 0.8, foot 1.2 torso lengths). $\kappa$ difference YOLO26-m minus YOLO11-s +0.059 (95 \% cluster-bootstrap interval over 12 sessions $-$0.030 to +0.149); by the rule fixed in advance, the contact limit holds with the evaluated segmenters. Test folder (35 frames): paper pipeline agreement 0.657, $\kappa$ 0.23; mean over the five fold models YOLO11-s 0.657 / 0.24, YOLO26-m 0.657 / 0.23.\end{minipage}
+\end{table}

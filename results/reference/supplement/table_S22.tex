@@ -1,0 +1,19 @@
+\begin{table}[h!]
+\centering\scriptsize
+\caption{Cross-tractor channel-group isolation under the corrected coding: one channel group standardized with the scored tractor's own camera statistics}\label{group}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Channel group & Trained on A, scored on B & Trained on B, scored on A\\
+\midrule
+none (temporal model, TCN configuration) & 0.816 & 0.818\\
+Keypoints & 0.856 & 0.815\\
+Contact & 0.748 & 0.822\\
+Facing & 0.874 & 0.820\\
+Kinematics & 0.873 & 0.819\\
+Context & 0.816 & 0.818\\
+Quality & 0.810 & 0.821\\
+Rule engine & 0.860 & 0.775\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize First seed. Re-scored once under the third amendment.\end{minipage}
+\end{table}

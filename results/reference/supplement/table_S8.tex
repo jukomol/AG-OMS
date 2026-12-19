@@ -1,0 +1,16 @@
+\begin{table}[h!]
+\centering\scriptsize
+\caption{Encoder configuration of the temporal model per fold (corrected runs: the searched configuration of the family chosen on inner validation)}\label{hyper}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Fold & Family & Width & Depth & Dropout & Learning rate & Imbalance handling & Encoder parameters & Full model\\
+\midrule
+Fold 1 & temporal convolution & 64 & 4 & 0.321 & 6.74e-04 & class-weighted cross-entropy & 110,016 & 119,051\\
+Fold 2 & temporal convolution & 64 & 4 & 0.392 & 9.30e-04 & class-weighted cross-entropy & 110,016 & 119,051\\
+Fold 3 & gated recurrent unit & 128 & 3 & 0.303 & 2.11e-04 & class-weighted cross-entropy & 845,312 & 863,179\\
+Fold 4 & Transformer & 128 & 3 & 0.322 & 9.47e-04 & focal & 616,448 & 634,315\\
+Fold 5 & gated recurrent unit & 128 & 3 & 0.364 & 5.01e-04 & focal & 845,312 & 863,179\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize Width and depth as built; depth = residual blocks (temporal convolution) or layers. Gated attention pooling: encoder width to 64, 64 to 1. Head dropout 0.2. AdamW, cosine schedule, gradient clipping 1.0, batch 32, at most 80 epochs, patience 12.\end{minipage}
+\end{table}

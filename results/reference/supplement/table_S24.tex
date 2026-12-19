@@ -1,0 +1,48 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Verdict deferral: the original comparison and the corrected conformal analysis with conformal calibration blocks, with no-deferral references.}
+\label{deffull}
+
+\begin{tabular}{@{}lllccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\textbf{A. Development pool (in-domain)}}\\
+Analysis & \shortstack[l]{Conformal\\calibration set} & Sets & \shortstack{Coverage,\\all units} & \shortstack{Coverage,\\high risk} & \shortstack{Coverage,\\low risk} & \shortstack{Single-label\\rate} & \shortstack{Error among\\issued verdicts}\\
+\midrule
+Original, about 0.90 of units given a verdict & other folds' out-of-fold predictions & marginal, $\alpha$ = 0.15 & — & — & — & 0.885 & 0.050\\
+ &  & confidence rule, frozen threshold & — & — & — & 0.900 & 0.098\\
+ &  & confidence rule, 0.5 boundary & — & — & — & 0.900 & 0.051\\
+Corrected, nominal 0.90 & conformal calibration blocks & marginal & 0.844 & 0.741 & 0.866 & 0.924 & 0.088\\
+ &  & class-conditional & 0.839 & 0.944 & 0.816 & 0.698 & 0.231\\
+Corrected, every unit gets a verdict &  & no deferral, 0.5 boundary & — & — & — & 1.000 & 0.109\\
+ &  & no deferral, frozen threshold & — & — & — & 1.000 & 0.211\\
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}
+\begin{tabular}{@{}lrlccccc@{}}
+\toprule
+\multicolumn{8}{@{}l}{\textbf{B. Held-out sets (corrected, nominal 0.90)}}\\
+Held-out set & Units & Sets & \shortstack{Coverage,\\all units} & \shortstack{Coverage,\\high risk} & \shortstack{Coverage,\\low risk} & \shortstack{Single-label\\rate} & \shortstack{Error among\\issued verdicts}\\
+\midrule
+Tractor A door camera & 652 & marginal & 0.917 & 0.781 & 0.950 & 0.960 & 0.045\\
+ &  & class-conditional & 0.954 & 0.969 & 0.950 & 0.727 & 0.063\\
+ &  & no deferral, 0.5 boundary & — & — & — & 1.000 & 0.063\\
+Tractor B door camera & 371 & marginal & 0.957 & 0.836 & 0.987 & 0.981 & 0.025\\
+ &  & class-conditional & 0.989 & 1.000 & 0.987 & 0.585 & 0.018\\
+ &  & no deferral, 0.5 boundary & — & — & — & 1.000 & 0.032\\
+Tractor A in-cab camera & 526 & marginal & 0.827 & 0.500 & 0.891 & 0.899 & 0.080\\
+ &  & class-conditional & 0.888 & 0.872 & 0.891 & 0.532 & 0.211\\
+ &  & no deferral, 0.5 boundary & — & — & — & 1.000 & 0.099\\
+Tractor B in-cab camera & 560 & marginal & 0.770 & 0.667 & 0.782 & 0.821 & 0.063\\
+ &  & class-conditional & 0.780 & 0.783 & 0.780 & 0.870 & 0.103\\
+ &  & no deferral, 0.5 boundary & — & — & — & 1.000 & 0.116\\
+Trained on A, scored on B & 944 & marginal & 0.878 & 0.925 & 0.871 & 0.963 & 0.127\\
+ &  & class-conditional & 0.841 & 1.000 & 0.815 & 0.717 & 0.222\\
+ &  & no deferral, 0.5 boundary & — & — & — & 1.000 & 0.143\\
+Trained on B, scored on A & 1,178 & marginal & 0.902 & 0.556 & 0.978 & 0.962 & 0.063\\
+ &  & class-conditional & 0.911 & 0.757 & 0.945 & 0.969 & 0.092\\
+ &  & no deferral, 0.5 boundary & — & — & — & 1.000 & 0.075\\
+\bottomrule
+\end{tabular}
+\begin{minipage}{0.98\textwidth}\vspace{2pt}\scriptsize Temporal model, first seed. Original: the pre-specified analysis, which calibrated fold k on the other folds' out-of-fold predictions (models trained on data that include fold k), compared with confidence-threshold deferral when about 90 \% of units receive a verdict (the original analysis called this share “coverage”; it is the single-label rate here, and set coverage was not computed); conformal verdicts amount to a 0.5 boundary, so the fair comparison is the 0.5-boundary row. Corrected (post hoc): conformal calibration blocks (at least 15 \% of each training part and at least 30 high-risk units; 203 to 401 units, 16 \% to 28 \%) take no part in training, early stopping, temperature calibration or threshold (the hyper-parameters had been searched earlier on data that included them), and model k's scores on them give the quantiles; class-conditional (Mondrian) sets use separate quantiles for the two classes; error level 0.10; empty and double sets defer. No deferral: the same conformal-analysis models (trained without the conformal calibration blocks; pooled PR-AUC 0.779 against 0.833 for the Table 2 model) give every unit a verdict (high-risk recall in-domain 0.781 at the 0.5 boundary and 0.859 at the frozen threshold). Held-out sets: conformal calibration blocks drawn from the training cameras or tractor, except for the model trained on tractor B, whose eligible blocks held only 13 units and no high-risk unit, so its inner-validation set (also used for early stopping, temperature calibration and threshold) served as conformal calibration set; temporal model (TCN configuration). Held-out PR-AUC of these conformal-analysis models (in brackets: the held-out models of Supplementary Table \ref{oodfull}): Tractor A door camera 0.917 (0.909); Tractor B door camera 0.965 (0.914); Tractor A in-cab camera 0.703 (0.700); Tractor B in-cab camera 0.720 (0.698); Trained on A, scored on B 0.782 (0.816); Trained on B, scored on A 0.818 (0.818).\end{minipage}
+\end{table*}

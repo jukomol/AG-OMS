@@ -1,0 +1,66 @@
+\begin{table}[h!]
+\centering\tiny
+\caption{Gradient boosting: all 55 per-unit summary features, by importance}\label{feat}
+\begin{tabular}{@{}r>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{6.2cm}>{\raggedright\arraybackslash}p{2.3cm}cc@{}}
+\toprule
+Rank & Feature (code) & Description & Source channel group & Mean |SHAP| & Gain share\\
+\midrule
+1 & facing out frac readable & share of structure frames with a readable facing estimate in which the person faces away & facing & 0.565 & 0.320\\
+2 & eng high frac & share of frames with the rule engine's highest alert & rule engine & 0.479 & 0.201\\
+3 & delta t ctx & net movement of the feet along the axis over the person's track, unit extended by 5 s each side & kinematics (context track) & 0.202 & 0.035\\
+4 & box h frac mean & mean height of the person box as a share of the image height & kinematics & 0.151 & 0.041\\
+5 & on steps s & time on the steps (s) & context & 0.149 & 0.025\\
+6 & eng R3 frac & share of frames with the rule engine's torso-facing-away alert & rule engine & 0.119 & 0.069\\
+7 & lat feet mean & mean sideways offset of the feet from the axis & kinematics & 0.114 & 0.025\\
+8 & t feet max & highest position of the feet along the axis & kinematics & 0.112 & 0.038\\
+9 & t feet last & position of the feet along the axis at the end of the unit (median of the last five frames) & kinematics & 0.085 & 0.018\\
+10 & facing out time s & time facing away while on the structure (s) & facing & 0.082 & 0.021\\
+11 & primary n slots primary track & number of frames covered by the selected person's track & quality (tracking) & 0.079 & 0.019\\
+12 & delta log h ctx & change in log person-box height over the extended track (in-cab direction cue) & kinematics (context track) & 0.079 & 0.015\\
+13 & facing out descent s & time facing away while descending on the steps (s) & facing + kinematics & 0.070 & 0.008\\
+14 & masks reliable & step and railing masks of the sequence judged usable (yes/no) & quality & 0.065 & 0.009\\
+15 & mean contacts & mean measured contact count on steps frames & contact & 0.064 & 0.012\\
+16 & delta t feet & net movement of the feet along the axis within the unit & kinematics & 0.063 & 0.008\\
+17 & n slots ctx & number of frames of the extended track & kinematics (context track) & 0.056 & 0.016\\
+18 & mean det score & mean person-detection confidence & quality & 0.052 & 0.007\\
+19 & t feet min & lowest position of the feet along the axis & kinematics & 0.040 & 0.010\\
+20 & t feet first & position of the feet along the axis at the start of the unit (median of the first five frames) & kinematics & 0.038 & 0.014\\
+21 & frac facing readable & share of structure frames with a readable facing estimate & facing & 0.038 & 0.007\\
+22 & n persons max & largest number of people in view in one frame & quality & 0.037 & 0.010\\
+23 & frac detected & share of frames with the person detected & quality & 0.034 & 0.006\\
+24 & kp conf min mean & mean of the lowest keypoint confidence per frame & quality & 0.031 & 0.006\\
+25 & delta log box h & change in log person-box height within the unit & kinematics & 0.031 & 0.008\\
+26 & descending s & time descending on the steps (s) & kinematics & 0.028 & 0.004\\
+27 & frac hidden wrists & share of frames with at least one wrist hidden & keypoints (confidence) & 0.027 & 0.004\\
+28 & mean hidden limbs & mean number of hidden limbs on steps frames & contact & 0.026 & 0.002\\
+29 & kp conf mean & mean keypoint confidence & quality & 0.024 & 0.006\\
+30 & frac hidden ankles & share of frames with at least one ankle hidden & keypoints (confidence) & 0.022 & 0.002\\
+31 & peak ascent speed bh & peak climbing speed along the axis (bh/s) & kinematics & 0.017 & 0.002\\
+32 & longest below3 s & longest stretch on the steps with fewer than three measured contacts (s) & contact & 0.017 & 0.003\\
+33 & mean abs v bh & mean absolute speed along the axis on the structure (bh/s) & kinematics & 0.015 & 0.002\\
+34 & frac on steps & share of frames on the steps & context & 0.015 & 0.004\\
+35 & time below3 upper s & time on the steps with fewer than three contacts even counting hidden limbs as contact (s) & contact & 0.014 & 0.003\\
+36 & eng R4 frac & share of frames with the rule engine's head-facing-away alert & rule engine & 0.013 & 0.000\\
+37 & eng medium frac & share of frames with the rule engine's medium alert & rule engine & 0.012 & 0.002\\
+38 & min contacts & lowest measured contact count on the steps & contact & 0.012 & 0.003\\
+39 & primary n persons max & largest number of people in view in one frame (track selection) & quality (tracking) & 0.011 & 0.002\\
+40 & frac on structure & share of frames on the access structure & context & 0.010 & 0.002\\
+41 & min contacts upper & lowest contact count on the steps, counting hidden limbs as contact & contact & 0.010 & 0.001\\
+42 & frac below3 & share of steps frames with fewer than three measured contacts & contact & 0.009 & 0.001\\
+43 & time below3 s & time on the steps with fewer than three measured contacts (s) & contact & 0.008 & 0.001\\
+44 & primary n candidate tracks & number of candidate person tracks in the unit & quality (tracking) & 0.007 & 0.001\\
+45 & peak descent speed bh & peak descent speed along the axis (bh/s) & kinematics & 0.006 & 0.001\\
+46 & longest below2 s & longest stretch on the steps with fewer than two measured contacts (s) & contact & 0.006 & 0.001\\
+47 & primary n track switches & number of frames where the selected track was absent & quality (tracking) & 0.005 & 0.000\\
+48 & head away time s & time with the head turned away while on the structure (s) & facing & 0.005 & 0.000\\
+49 & eng R5 frac & share of frames with the rule engine's fewer-than-three-contacts alert & rule engine & 0.003 & 0.001\\
+50 & longest below3 upper s & longest stretch on the steps with fewer than three contacts even counting hidden limbs (s) & contact & 0.002 & 0.001\\
+51 & eng max risk & highest rule-engine risk level in the unit & rule engine & 0.002 & 0.001\\
+52 & airborne events & number of airborne phases (Eq. 6: both ankles seen, no foot in contact, fast descent) & kinematics & 0.002 & 0.000\\
+53 & airborne time s & time airborne (s) & kinematics & 0.001 & 0.000\\
+54 & frac zero upper & share of steps frames with no contact even counting hidden limbs & contact & 0.000 & 0.000\\
+55 & eng available frac & share of frames with a rule-engine output & rule engine & 0.000 & 0.000\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize 55 features: fractions, durations, extremes and means of frames meeting a condition (for example facing away, fewer than three contacts on the steps, airborne), computed per unit from the 164 frame-level channels (frac: fraction of frames; readable: frames with a readable facing estimate; eng: rule-engine output; R3, R4, R5: the rule engine's torso-away, head-away and fewer-than-three-contacts alerts; ctx: context track). Importances: seed-0 boosters of the five folds; gain shares normalized per fold and averaged; SHAP (SHapley Additive exPlanations) = mean absolute TreeSHAP contribution.\end{minipage}
+\end{table}

@@ -1,0 +1,17 @@
+\begin{table}[h!]
+\centering\tiny
+\caption{Calibration and frozen thresholds (corrected runs, first seed)}\label{calib}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+System & Expected calibration error (10 equal-mass bins) & Brier & θ fold 1 & θ 2 & θ 3 & θ 4 & θ 5\\
+\midrule
+Rule engine (deterministic, no training) & 0.093 & 0.086 & 0.500 & 0.500 & 0.500 & 0.500 & 0.500\\
+Gradient boosting on summary features & 0.043 & 0.069 & 0.122 & 0.111 & 0.564 & 0.116 & 0.047\\
+Single-task episode Transformer, retrained & 0.043 & 0.063 & 0.303 & 0.095 & 0.183 & 0.290 & 0.201\\
+Temporal encoder with mean pooling & 0.068 & 0.081 & 0.269 & 0.205 & 0.866 & 0.149 & 0.182\\
+Temporal model & 0.064 & 0.065 & 0.263 & 0.365 & 0.839 & 0.071 & 0.221\\
+Temporal model with self-supervised pretraining & 0.089 & 0.080 & 0.128 & 0.178 & 0.934 & 0.030 & 0.141\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize Threshold frozen on each fold's calibrated inner validation for a 0.90 high-risk recall target; the rule engine has a fixed decision rule.\end{minipage}
+\end{table}

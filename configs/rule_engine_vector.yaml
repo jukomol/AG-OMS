@@ -1,0 +1,424 @@
+# 41-value vector the rule engine writes for each person. Every index pinned; all values in [0, 1]; NaN never allowed.
+# Sentinel = value used when the quantity cannot be computed (counted in the quality report);
+# null = always computable.
+version: 1
+dim: 41
+source: cabaccess/rules/vector.py (FeatureVectorBuilder)
+features:
+- index: 0
+  name: contact_LH
+  block: contact_flags
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: binary; gripping hand = 0
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: null
+- index: 1
+  name: contact_RH
+  block: contact_flags
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: binary; gripping hand = 0
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: null
+- index: 2
+  name: contact_LF
+  block: contact_flags
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: binary; gripping hand = 0
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: null
+- index: 3
+  name: contact_RF
+  block: contact_flags
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: binary; gripping hand = 0
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: null
+- index: 4
+  name: facing_x
+  block: facing
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: (v + 1) / 2 of the unit chest direction in the camera's facing-reference frame (x toward the machine)
+  producing_module: cabaccess/rules/vector.py + kinematics.torso_facing
+  sentinel: 0.5
+  note: 0.5 when facing is unknown (no shoulder/hip pair)
+- index: 5
+  name: facing_y
+  block: facing
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: (v + 1) / 2 of the unit chest direction in the camera's facing-reference frame (x toward the machine)
+  producing_module: cabaccess/rules/vector.py + kinematics.torso_facing
+  sentinel: 0.5
+  note: 0.5 when facing is unknown (no shoulder/hip pair)
+- index: 6
+  name: cab_alignment
+  block: facing
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: angle(chest, reference) / π
+  producing_module: cabaccess/rules/vector.py
+  sentinel: 0.5
+- index: 7
+  name: support_dist_LH
+  block: support_distance
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: min distance to the nearest valid support ÷ torso length, clipped at 1
+  producing_module: cabaccess/rules/measure.py + evaluators.py
+  sentinel: 1.0
+- index: 8
+  name: support_dist_RH
+  block: support_distance
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: min distance to the nearest valid support ÷ torso length, clipped at 1
+  producing_module: cabaccess/rules/measure.py + evaluators.py
+  sentinel: 1.0
+- index: 9
+  name: support_dist_LF
+  block: support_distance
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: min distance to the nearest valid support ÷ torso length, clipped at 1
+  producing_module: cabaccess/rules/measure.py + evaluators.py
+  sentinel: 1.0
+- index: 10
+  name: support_dist_RF
+  block: support_distance
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: min distance to the nearest valid support ÷ torso length, clipped at 1
+  producing_module: cabaccess/rules/measure.py + evaluators.py
+  sentinel: 1.0
+- index: 11
+  name: flex_L_elbow
+  block: joint_angles
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: flexion (π − interior angle) ÷ π
+  producing_module: cabaccess/rules/kinematics.flexion
+  sentinel: 0.5
+- index: 12
+  name: flex_R_elbow
+  block: joint_angles
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: flexion (π − interior angle) ÷ π
+  producing_module: cabaccess/rules/kinematics.flexion
+  sentinel: 0.5
+- index: 13
+  name: flex_L_knee
+  block: joint_angles
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: flexion (π − interior angle) ÷ π
+  producing_module: cabaccess/rules/kinematics.flexion
+  sentinel: 0.5
+- index: 14
+  name: flex_R_knee
+  block: joint_angles
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: flexion (π − interior angle) ÷ π
+  producing_module: cabaccess/rules/kinematics.flexion
+  sentinel: 0.5
+- index: 15
+  name: occluded_LH
+  block: occlusion_flags
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: 'binary: limb inferred by a kinematic fallback or not computable'
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: 1.0
+- index: 16
+  name: occluded_RH
+  block: occlusion_flags
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: 'binary: limb inferred by a kinematic fallback or not computable'
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: 1.0
+- index: 17
+  name: occluded_LF
+  block: occlusion_flags
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: 'binary: limb inferred by a kinematic fallback or not computable'
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: 1.0
+- index: 18
+  name: occluded_RF
+  block: occlusion_flags
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: 'binary: limb inferred by a kinematic fallback or not computable'
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: 1.0
+- index: 19
+  name: overlap_stairs
+  block: structure_overlap
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: fraction of the person box covered by the structure / zone
+  producing_module: cabaccess/rules/kinematics.MaskField.box_overlap
+  sentinel: null
+- index: 20
+  name: overlap_railings
+  block: structure_overlap
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: fraction of the person box covered by the structure / zone
+  producing_module: cabaccess/rules/kinematics.MaskField.box_overlap
+  sentinel: null
+- index: 21
+  name: overlap_door_zone
+  block: structure_overlap
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: fraction of the person box covered by the structure / zone
+  producing_module: cabaccess/rules/kinematics.MaskField.box_overlap
+  sentinel: null
+- index: 22
+  name: overlap_ground_zone
+  block: structure_overlap
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: fraction of the person box covered by the structure / zone
+  producing_module: cabaccess/rules/kinematics.MaskField.box_overlap
+  sentinel: null
+- index: 23
+  name: grip_L
+  block: grip
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: open-vocabulary detector confidence (YOLO-World), structure detections dropped
+  producing_module: cabaccess/perception/grip.py:ObjectGripDetector
+  sentinel: null
+- index: 24
+  name: grip_R
+  block: grip
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: open-vocabulary detector confidence (YOLO-World), structure detections dropped
+  producing_module: cabaccess/perception/grip.py:ObjectGripDetector
+  sentinel: null
+- index: 25
+  name: contact_conf_LH
+  block: contact_confidence
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: keypoint confidence × |distance − threshold| / threshold (clipped); fallback × 0.5
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: 0.0
+  note: † replaces a former velocity slot
+- index: 26
+  name: contact_conf_RH
+  block: contact_confidence
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: keypoint confidence × |distance − threshold| / threshold (clipped); fallback × 0.5
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: 0.0
+  note: † replaces a former velocity slot
+- index: 27
+  name: contact_conf_LF
+  block: contact_confidence
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: keypoint confidence × |distance − threshold| / threshold (clipped); fallback × 0.5
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: 0.0
+  note: † replaces a former velocity slot
+- index: 28
+  name: contact_conf_RF
+  block: contact_confidence
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: keypoint confidence × |distance − threshold| / threshold (clipped); fallback × 0.5
+  producing_module: cabaccess/rules/evaluators.py:ContactPointEvaluator
+  sentinel: 0.0
+  note: † replaces a former velocity slot
+- index: 29
+  name: ctx_ON_GROUND
+  block: context
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: one-hot
+  producing_module: cabaccess/rules/evaluators.py:ContextStateClassifier
+  sentinel: null
+- index: 30
+  name: ctx_APPROACHING
+  block: context
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: one-hot
+  producing_module: cabaccess/rules/evaluators.py:ContextStateClassifier
+  sentinel: null
+- index: 31
+  name: ctx_ON_STEPS
+  block: context
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: one-hot
+  producing_module: cabaccess/rules/evaluators.py:ContextStateClassifier
+  sentinel: null
+- index: 32
+  name: ctx_AT_DOOR
+  block: context
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: one-hot
+  producing_module: cabaccess/rules/evaluators.py:ContextStateClassifier
+  sentinel: null
+- index: 33
+  name: ctx_IN_CAB
+  block: context
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: one-hot
+  producing_module: cabaccess/rules/evaluators.py:ContextStateClassifier
+  sentinel: null
+- index: 34
+  name: door_open_score
+  block: door
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: door-open probability (perception) or GT on Dataset 1
+  producing_module: perception (door head / classifier)
+  sentinel: 0.5
+- index: 35
+  name: door_zone_cover
+  block: door
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: person box ∩ door zone ÷ door-zone area
+  producing_module: cabaccess/rules/measure.py
+  sentinel: null
+- index: 36
+  name: hand_in_door_zone
+  block: door
+  range:
+  - 0.0
+  - 1.0
+  kind: binary
+  normalization: 'binary: a usable wrist inside the door/cab zone'
+  producing_module: cabaccess/rules/measure.py
+  sentinel: null
+- index: 37
+  name: com_support_margin
+  block: stability
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: (clip(signed distance of hip midpoint to the support polygon ÷ torso, −1, 1) + 1) / 2
+  producing_module: cabaccess/rules/vector.py:_com_margin
+  sentinel: 0.5
+- index: 38
+  name: height_above_lowest_step
+  block: stability
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: feet position along the climbing axis above the ground end (px) ÷ person height, clipped
+  producing_module: cabaccess/rules/vector.py
+  sentinel: 0.5
+- index: 39
+  name: head_torso_agreement
+  block: stability
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: (cos(head, chest) + 1) / 2
+  producing_module: cabaccess/rules/vector.py
+  sentinel: 0.5
+  note: † replaces a former velocity slot
+- index: 40
+  name: heuristic_confidence
+  block: stability
+  range:
+  - 0.0
+  - 1.0
+  kind: continuous
+  normalization: 0.5 × facing certainty + 0.5 × mean contact confidence
+  producing_module: cabaccess/rules/evaluators.py:RiskEvaluator
+  sentinel: null

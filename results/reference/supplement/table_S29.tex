@@ -1,0 +1,21 @@
+\begin{table}[h!]
+\centering\tiny
+\caption{Pilot ideas re-run with the corrected encoder and coding (one seed, fixed hyper-parameters; paired against the temporal convolution on the same folds)}\label{pilots}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Idea & Δ area under the PR curve [95 \% CI] & p (bootstrap) & p (corrected t)\\
+\midrule
+soft Medium targets (q = 0.5) & $-$0.010 [$-$0.052, +0.014] & 0.480 & 0.050\\
+rule-consistency loss (w = 0.5) & 0.000 [$-$0.007, +0.033] & 0.952 & 0.612\\
+support-polygon stability channels & $-$0.009 [$-$0.031, +0.025] & 0.708 & 0.881\\
+focal loss & $-$0.008 [$-$0.030, +0.014] & 0.464 & 0.566\\
+class-balanced sampling & $-$0.011 [$-$0.044, +0.046] & 0.736 & 0.926\\
+precursor: causal encoder, first 50 \% of the unit visible & $-$0.133 [$-$0.243, $-$0.077] & 0.000 & 0.024\\
+3D-lifted joint channels (MotionBERT lifter trained on Human3.6M, +51 channels) & $-$0.015 [$-$0.033, +0.005] & 0.128 & 0.132\\
+pretrained motion encoder, frozen (MotionBERT dual-stream Transformer fused with the 164 feature channels) & $-$0.043 [$-$0.057, +0.023] & 0.304 & 0.521\\
+pretrained motion encoder, fine-tuned & $-$0.074 [$-$0.113, $-$0.047] & 0.000 & 0.085\\
+per-camera normalization (in-domain cost) & $-$0.032 [$-$0.060, +0.021] & 0.120 & 0.884\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize Sixteen ideas were considered and eleven piloted (32 pilot runs in the original analysis). Seven are in this table: 3D joint lifting, the pretrained motion encoder (frozen and fine-tuned), the rule-consistency loss, stability channels, soft targets for the former medium class, precursor forecasting and per-camera normalization; focal loss and class-balanced sampling are imbalance options of the search, shown for completeness. Conformal deferral, robustness to perception noise and cross-camera generalization are reported in the main text; counterfactual explanations (40 high-risk units explained, the first edit was facing the machine in all 40) are not used in the paper. Five ideas were not piloted (state-space encoder, video foundation-model branch, a vision-language judge, a body-tractor contact graph and simulation-generated rare events; reasons in the analysis records).\end{minipage}
+\end{table}

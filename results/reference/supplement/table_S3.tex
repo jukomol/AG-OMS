@@ -1,0 +1,17 @@
+\begin{table}[h!]
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\caption{Pose-estimation model comparison (17 COCO keypoints)}\label{sp2}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Candidate & OKS AP, held-out sessions [95 \% CI] & AP50 & PCK wrists & PCK ankles & OKS AP, test folder & In best CI (test) & ms per frame & Parameters (M)\\
+\midrule
+ViTPose++-B (chosen) & 0.718 [0.671, 0.765] & 0.938 & 0.952 & 0.855 & 0.758 & yes & 27.9 & 125.4\\
+ViTPose++-L & 0.727 [0.666, 0.788] & 0.940 & 0.958 & 0.847 & 0.755 & yes & 49.3 & 434.4\\
+RTMPose-M & 0.634 [0.517, 0.751] & 0.915 & 0.944 & 0.659 & 0.708 & no & 12.1 & 13.6\\
+YOLO26-m pose & 0.626 [0.520, 0.731] & 0.926 & 0.917 & 0.722 & 0.642 & no & 5.1 & 21.5\\
+YOLO26-s pose & 0.572 [0.485, 0.659] & 0.900 & 0.879 & 0.685 & 0.632 & no & 4.8 & 10.4\\
+YOLO11-m pose & 0.566 [0.476, 0.656] & 0.916 & 0.895 & 0.613 & 0.605 & no & 5.0 & 20.9\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize OKS: object keypoint similarity; PCK: percentage of correct keypoints. The chosen model refitted on all 283 development frames scored 0.764 on the test folder. As Table \ref{sp1}; top-down models (ViTPose++, RTMPose) include the person detector in their latency.\end{minipage}
+\end{table}

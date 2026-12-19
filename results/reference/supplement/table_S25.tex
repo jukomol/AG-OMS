@@ -1,0 +1,29 @@
+\begin{table}[h!]
+\centering\tiny
+\caption{Prevalence-aware subgroup comparison (seed ensemble, corrected runs)}\label{subgroups}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Subgroup & System & Units & No-skill level & PR-AUC & AUROC & Recall at θ\\
+\midrule
+direction: egress & Rule engine (deterministic, no training) & 648 & 0.327 & 0.937 & 0.958 & 0.948\\
+direction: egress & Gradient boosting on summary features & 648 & 0.327 & 0.934 & 0.964 & 0.939\\
+direction: egress & Temporal model & 648 & 0.327 & 0.949 & 0.970 & 0.939\\
+direction: ingress & Rule engine (deterministic, no training) & 653 & 0.054 & 0.392 & 0.712 & 0.514\\
+direction: ingress & Gradient boosting on summary features & 653 & 0.054 & 0.442 & 0.904 & 0.543\\
+direction: ingress & Temporal model & 653 & 0.054 & 0.520 & 0.852 & 0.514\\
+railing masks after consensus: present & Rule engine (deterministic, no training) & 1263 & 0.206 & 0.828 & 0.896 & 0.827\\
+railing masks after consensus: present & Gradient boosting on summary features & 1263 & 0.206 & 0.865 & 0.941 & 0.877\\
+railing masks after consensus: present & Temporal model & 1263 & 0.206 & 0.844 & 0.893 & 0.819\\
+railing masks after consensus: none (removed) & Rule engine (deterministic, no training) & 560 & 0.107 & 0.708 & 0.916 & 0.917\\
+railing masks after consensus: none (removed) & Gradient boosting on summary features & 560 & 0.107 & 0.748 & 0.930 & 0.917\\
+railing masks after consensus: none (removed) & Temporal model & 560 & 0.107 & 0.783 & 0.942 & 0.883\\
+near a perception frame & Rule engine (deterministic, no training) & 464 & 0.287 & 0.900 & 0.932 & 0.902\\
+near a perception frame & Gradient boosting on summary features & 464 & 0.287 & 0.910 & 0.953 & 0.910\\
+near a perception frame & Temporal model & 464 & 0.287 & 0.899 & 0.939 & 0.880\\
+not near & Rule engine (deterministic, no training) & 1359 & 0.138 & 0.742 & 0.871 & 0.802\\
+not near & Gradient boosting on summary features & 1359 & 0.138 & 0.795 & 0.926 & 0.866\\
+not near & Temporal model & 1359 & 0.138 & 0.793 & 0.878 & 0.797\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize The no-skill level of the area under the precision–recall curve equals prevalence, so PR-AUC is not comparable across subgroups with different prevalence; AUROC is prevalence-independent.\end{minipage}
+\end{table}

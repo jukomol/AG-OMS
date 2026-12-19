@@ -1,0 +1,20 @@
+\begin{table}[h!]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Facing-estimate validation on the perception frames (post hoc, exploratory)}\label{facingval}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Camera & Frames & Unreadable share & Readable & Agreement & $\kappa$ & Confusion FF / FA / AF / AA\\
+\midrule
+All cameras & 260 & 0.023 & 252 & 0.917 & 0.83 & 115 / 5 / 16 / 116\\
+All cameras (test folder) & 35 & 0.000 & 35 & 0.886 & 0.71 & 24 / 0 / 4 / 7\\
+Tractor A door camera & 91 & 0.011 & 89 & 0.955 & 0.91 & 35 / 1 / 3 / 50\\
+Tractor A door camera (test folder) & 24 & 0.000 & 24 & 0.958 & 0.90 & 16 / 0 / 1 / 7\\
+Second door position, tractor B & 3 & 0.000 & 3 & 1.000 & n/a & 3 / 0 / 0 / 0\\
+Tractor B door camera & 54 & 0.037 & 52 & 0.962 & 0.92 & 30 / 1 / 1 / 20\\
+Tractor A in-cab camera & 52 & 0.000 & 52 & 0.731 & 0.47 & 23 / 2 / 12 / 15\\
+Tractor A in-cab camera (test folder) & 11 & 0.000 & 11 & 0.727 & 0.00 & 8 / 0 / 3 / 0\\
+Tractor B in-cab camera & 60 & 0.051 & 56 & 0.982 & 0.96 & 24 / 1 / 0 / 31\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize Confusion: annotated orientation then estimate; F = facing the machine, A = facing away. Facing away (Eq. 4) from predicted keypoints of the session-held-out pose fold models (development frames) or the refitted model (test folder) against annotated orientation; reference vector r\_c computed leave-one-session-out within each camera from annotated keypoints (test folder: all development frames of the camera). Left–right swaps of predicted against annotated joints: all cameras, back (facing away): shoulders 0.008 (n 126), hips 0.036 (n 84); all cameras, front (facing the machine): shoulders 0.016 (n 128), hips 0.000 (n 91). Agreement against the number of annotated frames per camera used for r\_c (50 seeded draws; k = all is in-sample): Tractor A door camera: k = 5 0.97, k = 10 0.95, k = 20 0.95, k = all 0.96; Tractor B door camera: k = 5 0.96, k = 10 0.96, k = 20 0.96, k = all 0.96; Tractor A in-cab camera: k = 5 0.73, k = 10 0.72, k = 20 0.72, k = all 0.73; Tractor B in-cab camera: k = 5 0.98, k = 10 0.98, k = 20 0.98, k = all 0.98. Definitions fixed before running (Section \ref{secval}).\end{minipage}
+\end{table}

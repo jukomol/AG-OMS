@@ -1,0 +1,24 @@
+\begin{table}[h!]
+\centering\tiny
+\caption{Same-rater agreement on the 92 overlap climbs, by subgroup: the rater's first, pre-reveal dashboard saves vs the labels derived from the rater's own clips}\label{reviewer}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Subgroup & Climbs & Agreement & Binary $\kappa$ [95 \% CI] & High risk, clip-derived / dashboard\\
+\midrule
+camera: tractor A door camera & 44 & 0.864 & 0.720 [0.45, 1.00] & 16 / 20\\
+camera: tractor B door camera & 24 & 1.000 & 1.000 [1.00, 1.00] & 9 / 9\\
+camera: tractor A in-cab camera & 20 & 0.850 & 0.681 [0.30, 0.96] & 8 / 7\\
+queue: stratified random & 32 & 0.906 & 0.788 [0.45, 1.00] & 10 / 11\\
+queue: extraction-quality flags & 36 & 0.861 & 0.713 [0.50, 0.91] & 13 / 16\\
+queue: blind repeats & 24 & 0.958 & 0.913 [0.80, 1.00] & 10 / 9\\
+direction: egress & 44 & 0.886 & 0.767 [0.53, 1.00] & 25 / 26\\
+direction: ingress & 35 & 0.971 & 0.842 [0.00, 1.00] & 3 / 4\\
+direction: unclear & 13 & 0.769 & 0.530 [0.00, 1.00] & 5 / 6\\
+view: cross & 42 & 0.857 & 0.682 [0.32, 0.92] & 12 / 16\\
+view: same & 50 & 0.940 & 0.876 [0.77, 1.00] & 21 / 20\\
+pool: development pool & 69 & 0.913 & 0.823 [0.66, 1.00] & 29 / 31\\
+inside fixed-test-set blocks (excluded from the pool) & 23 & 0.870 & 0.587 [0.29, 0.85] & 4 / 5\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize All risk labels are one rater's (the first author). Binary confusion of the first, pre-reveal saves against the clip-derived labels: both high 30, clip-derived high only 3, dashboard high only 6, both low 53. On these climbs the rater changed 7 dashboard labels after the reveal (3 across the high/low boundary). One climb edited on the dashboard after the corpus was frozen keeps its frozen label. View: same = the clip-derived label from clips on the same camera; cross = from the other camera's clips. Subgroups with fewer than 10 climbs are not shown (so the camera rows sum to fewer than 92). Queues of the episode dashboard: stratified random = sample by camera and direction; extraction-quality flags = climbs flagged for few keypoints, unusual length or unclear direction; blind repeats = climbs that already carried a label derived from the rater's clips, shown again without it; the reference keeps the dashboard label as saved at the corpus freeze.\end{minipage}
+\end{table}

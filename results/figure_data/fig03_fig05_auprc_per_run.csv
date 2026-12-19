@@ -1,0 +1,151 @@
+code,system,seed,fold,auprc
+B0,"Rule engine (deterministic, no training)",0,fold0,0.9353334704594126
+B0,"Rule engine (deterministic, no training)",0,fold1,0.8087144484487601
+B0,"Rule engine (deterministic, no training)",0,fold2,0.5767038755165087
+B0,"Rule engine (deterministic, no training)",0,fold3,0.826513911817428
+B0,"Rule engine (deterministic, no training)",0,fold4,0.8153842394300332
+B0,"Rule engine (deterministic, no training)",1,fold0,0.9353334704594126
+B0,"Rule engine (deterministic, no training)",1,fold1,0.8087144484487601
+B0,"Rule engine (deterministic, no training)",1,fold2,0.5767038755165087
+B0,"Rule engine (deterministic, no training)",1,fold3,0.826513911817428
+B0,"Rule engine (deterministic, no training)",1,fold4,0.8153842394300332
+B0,"Rule engine (deterministic, no training)",2,fold0,0.9353334704594126
+B0,"Rule engine (deterministic, no training)",2,fold1,0.8087144484487601
+B0,"Rule engine (deterministic, no training)",2,fold2,0.5767038755165087
+B0,"Rule engine (deterministic, no training)",2,fold3,0.826513911817428
+B0,"Rule engine (deterministic, no training)",2,fold4,0.8153842394300332
+B3,Gradient boosting on summary features,0,fold0,0.9210306200411748
+B3,Gradient boosting on summary features,0,fold1,0.8991221100127357
+B3,Gradient boosting on summary features,0,fold2,0.6634312303416873
+B3,Gradient boosting on summary features,0,fold3,0.9078356968245599
+B3,Gradient boosting on summary features,0,fold4,0.8517870363584349
+B3,Gradient boosting on summary features,1,fold0,0.9272587416435242
+B3,Gradient boosting on summary features,1,fold1,0.8949585976604465
+B3,Gradient boosting on summary features,1,fold2,0.6615996590067161
+B3,Gradient boosting on summary features,1,fold3,0.9122770970239872
+B3,Gradient boosting on summary features,1,fold4,0.8471991256194579
+B3,Gradient boosting on summary features,2,fold0,0.9265962463125083
+B3,Gradient boosting on summary features,2,fold1,0.8855605914924898
+B3,Gradient boosting on summary features,2,fold2,0.6459985941485508
+B3,Gradient boosting on summary features,2,fold3,0.9081766827281957
+B3,Gradient boosting on summary features,2,fold4,0.8415467207119806
+B2,"Previous Transformer, retrained",0,fold0,0.9597934930440083
+B2,"Previous Transformer, retrained",0,fold1,0.911046391656041
+B2,"Previous Transformer, retrained",0,fold2,0.6646136662739033
+B2,"Previous Transformer, retrained",0,fold3,0.9124313904512851
+B2,"Previous Transformer, retrained",0,fold4,0.9010301926747905
+B2,"Previous Transformer, retrained",1,fold0,0.9565327519965584
+B2,"Previous Transformer, retrained",1,fold1,0.8705044226793833
+B2,"Previous Transformer, retrained",1,fold2,0.6986344107358828
+B2,"Previous Transformer, retrained",1,fold3,0.9136426068835337
+B2,"Previous Transformer, retrained",1,fold4,0.7963739980207798
+B2,"Previous Transformer, retrained",2,fold0,0.9520138456383305
+B2,"Previous Transformer, retrained",2,fold1,0.8594290652695941
+B2,"Previous Transformer, retrained",2,fold2,0.6953639454436424
+B2,"Previous Transformer, retrained",2,fold3,0.8999299569730498
+B2,"Previous Transformer, retrained",2,fold4,0.8983047203462757
+B4,Temporal encoder with mean pooling,0,fold0,0.8772212379000621
+B4,Temporal encoder with mean pooling,0,fold1,0.8223844263155171
+B4,Temporal encoder with mean pooling,0,fold2,0.6438655376470585
+B4,Temporal encoder with mean pooling,0,fold3,0.8987442758468662
+B4,Temporal encoder with mean pooling,0,fold4,0.7540338170619562
+B4,Temporal encoder with mean pooling,1,fold0,0.9411290097711417
+B4,Temporal encoder with mean pooling,1,fold1,0.8839766131116826
+B4,Temporal encoder with mean pooling,1,fold2,0.592517523708986
+B4,Temporal encoder with mean pooling,1,fold3,0.9047134540989682
+B4,Temporal encoder with mean pooling,1,fold4,0.828423566681307
+B4,Temporal encoder with mean pooling,2,fold0,0.9250201011346645
+B4,Temporal encoder with mean pooling,2,fold1,0.8326204637463717
+B4,Temporal encoder with mean pooling,2,fold2,0.5900918259799066
+B4,Temporal encoder with mean pooling,2,fold3,0.912942106915278
+B4,Temporal encoder with mean pooling,2,fold4,0.8236979633833333
+B5,Proposed model,0,fold0,0.9635090526799085
+B5,Proposed model,0,fold1,0.8924480826376354
+B5,Proposed model,0,fold2,0.6734067613078316
+B5,Proposed model,0,fold3,0.8673204734580493
+B5,Proposed model,0,fold4,0.9013322127785941
+B5,Proposed model,1,fold0,0.9529774044221336
+B5,Proposed model,1,fold1,0.8637133146433155
+B5,Proposed model,1,fold2,0.6286587165362166
+B5,Proposed model,1,fold3,0.8657371175848381
+B5,Proposed model,1,fold4,0.859161997888584
+B5,Proposed model,2,fold0,0.9597665297527184
+B5,Proposed model,2,fold1,0.8747073903259073
+B5,Proposed model,2,fold2,0.6476904869219767
+B5,Proposed model,2,fold3,0.871185050903297
+B5,Proposed model,2,fold4,0.9079298419232377
+B6,Proposed model with self-supervised pretraining,0,fold0,0.944083975189274
+B6,Proposed model with self-supervised pretraining,0,fold1,0.861987661851642
+B6,Proposed model with self-supervised pretraining,0,fold2,0.6994180188460005
+B6,Proposed model with self-supervised pretraining,0,fold3,0.8625612445221407
+B6,Proposed model with self-supervised pretraining,0,fold4,0.9000399730089367
+B6,Proposed model with self-supervised pretraining,1,fold0,0.9281445764500857
+B6,Proposed model with self-supervised pretraining,1,fold1,0.8773012927340702
+B6,Proposed model with self-supervised pretraining,1,fold2,0.678429300965097
+B6,Proposed model with self-supervised pretraining,1,fold3,0.8834736089967021
+B6,Proposed model with self-supervised pretraining,1,fold4,0.8905542485662261
+B6,Proposed model with self-supervised pretraining,2,fold0,0.9630752378312865
+B6,Proposed model with self-supervised pretraining,2,fold1,0.8827771002175634
+B6,Proposed model with self-supervised pretraining,2,fold2,0.6809007758637768
+B6,Proposed model with self-supervised pretraining,2,fold3,0.8709019482057567
+B6,Proposed model with self-supervised pretraining,2,fold4,0.8949669799412308
+A1,Proposed model with per-camera normalization,0,fold0,0.9457569702932245
+A1,Proposed model with per-camera normalization,0,fold1,0.8754163978925429
+A1,Proposed model with per-camera normalization,0,fold2,0.6786236867960163
+A1,Proposed model with per-camera normalization,0,fold3,0.8621656428794399
+A1,Proposed model with per-camera normalization,0,fold4,0.8831886853976212
+A1,Proposed model with per-camera normalization,1,fold0,0.9533486397721826
+A1,Proposed model with per-camera normalization,1,fold1,0.898923611953552
+A1,Proposed model with per-camera normalization,1,fold2,0.4685121970757705
+A1,Proposed model with per-camera normalization,1,fold3,0.8902802755319407
+A1,Proposed model with per-camera normalization,1,fold4,0.836149474481182
+A1,Proposed model with per-camera normalization,2,fold0,0.943438994993207
+A1,Proposed model with per-camera normalization,2,fold1,0.9026512156586353
+A1,Proposed model with per-camera normalization,2,fold2,0.6795965379073804
+A1,Proposed model with per-camera normalization,2,fold3,0.8524914656674589
+A1,Proposed model with per-camera normalization,2,fold4,0.8935163776247733
+A6,Proposed model without quality channels (post hoc),0,fold0,0.9729600653977397
+A6,Proposed model without quality channels (post hoc),0,fold1,0.874963897341744
+A6,Proposed model without quality channels (post hoc),0,fold2,0.6861196933449608
+A6,Proposed model without quality channels (post hoc),0,fold3,0.8793418875559992
+A6,Proposed model without quality channels (post hoc),0,fold4,0.8188290561435246
+A6,Proposed model without quality channels (post hoc),1,fold0,0.9686739412930692
+A6,Proposed model without quality channels (post hoc),1,fold1,0.8775460738794905
+A6,Proposed model without quality channels (post hoc),1,fold2,0.6167079306198099
+A6,Proposed model without quality channels (post hoc),1,fold3,0.8590534618950939
+A6,Proposed model without quality channels (post hoc),1,fold4,0.8700602056998467
+A6,Proposed model without quality channels (post hoc),2,fold0,0.9734695092773805
+A6,Proposed model without quality channels (post hoc),2,fold1,0.8646063383590407
+A6,Proposed model without quality channels (post hoc),2,fold2,0.6605073600661588
+A6,Proposed model without quality channels (post hoc),2,fold3,0.8841801977842743
+A6,Proposed model without quality channels (post hoc),2,fold4,0.9021000901544121
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,0,fold0,0.9607768574638411
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,0,fold1,0.869121946509438
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,0,fold2,0.6812513066241445
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,0,fold3,0.8620105220758651
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,0,fold4,0.9012636216274265
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,1,fold0,0.9596224938627591
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,1,fold1,0.8935642764987494
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,1,fold2,0.6483841739823446
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,1,fold3,0.8736417349965828
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,1,fold4,0.8840693828625235
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,2,fold0,0.9548241583389099
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,2,fold1,0.8553108699350465
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,2,fold2,0.7462922664128225
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,2,fold3,0.8665167435904608
+B5_mb_frozen,Proposed model with frozen MotionBERT encoder,2,fold4,0.9020956906441702
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,0,fold0,0.961784981534638
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,0,fold1,0.8414060446472578
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,0,fold2,0.6559718113035853
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,0,fold3,0.8557934069843809
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,0,fold4,0.8292364234691912
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,1,fold0,0.9458608708174017
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,1,fold1,0.8234028510550571
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,1,fold2,0.6783271340019132
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,1,fold3,0.842789213736109
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,1,fold4,0.7959599409760463
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,2,fold0,0.9443269305309292
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,2,fold1,0.8502133802530453
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,2,fold2,0.6371366205302844
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,2,fold3,0.8919612266508374
+B5_mb_ft,Proposed model with fine-tuned MotionBERT encoder,2,fold4,0.784585722135752

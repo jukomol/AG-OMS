@@ -1,0 +1,17 @@
+\begin{table}[h!]
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\caption{Fourth amendment (post hoc sensitivity analysis): held-out results with hyper-parameters searched on each held-out split's own training data}\label{a4}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Held-out set & TM, third & TM, fourth & GB, third & GB, fourth & GB $-$ TM, fourth\\
+\midrule
+Tractor A door camera & 0.909 [0.854, 0.961] & 0.895 [0.852, 0.957] & 0.897 [0.836, 0.958] & 0.885 [0.817, 0.956] & $-$0.010 [$-$0.083, +0.055]\\
+Tractor B door camera & 0.914 [0.782, 0.971] & 0.957 [0.897, 0.991] & 0.948 [0.932, 0.992] & 0.926 [0.885, 0.977] & $-$0.031 [$-$0.062, +0.034]\\
+Tractor A in-cab camera & 0.700 [0.327, 0.840] & 0.719 [0.394, 0.847] & 0.720 [0.335, 0.859] & 0.720 [0.333, 0.857] & +0.001 [$-$0.112, +0.038]\\
+Tractor B in-cab camera & 0.698 [0.655, 0.854] & 0.750 [0.691, 0.900] & 0.782 [0.627, 0.916] & 0.795 [0.588, 0.913] & +0.044 [$-$0.150, +0.078]\\
+Trained on A, scored on B & 0.816 [0.730, 0.917] & 0.767 [0.705, 0.922] & 0.863 [0.797, 0.919] & 0.836 [0.779, 0.887] & +0.069 [$-$0.048, +0.112]\\
+Trained on B, scored on A & 0.818 [0.693, 0.881] & 0.800 [0.647, 0.858] & 0.806 [0.649, 0.883] & 0.819 [0.657, 0.889] & +0.019 [$-$0.022, +0.057]\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize PR-AUC of the first seed with 95 \% cluster-bootstrap intervals over the held-out set's time blocks; GB: gradient boosting; TM: temporal model; third, fourth: the amendment under which the set was scored. The third amendment used the first development fold's searched settings, whose search data contained units of every camera and both tractors; the fourth amendment searched 20 trials per system on each split's training data only (held-out units untouched) and scored the held-out sets once.\end{minipage}
+\end{table}

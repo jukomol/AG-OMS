@@ -1,0 +1,29 @@
+# Feature layer (cabaccess.features). Distances are in torso lengths, speeds in body heights per second.
+fps: 10
+kp_min: 0.30                 # keypoint confidence below this = hidden
+contact:
+  hand_frac: 0.8             # wrist within this x torso of a railing (Eq. 2)
+  foot_frac: 1.2             # ankle within this x torso of the steps, or inside the ground polygon (Eq. 2)
+  stationary_bh_s: 1.5       # limb speed above this (body heights / s) breaks a contact (stationarity check); NaN speed counts as still
+  dist_clip: 3.0             # distance channels are clipped at this many torso lengths
+  footprint_lat_max: 1.0     # a foot inside the stairs footprint (climbing band, |lateral| <= this x half-width) counts as on the stairs
+facing:
+  torso_tau: 0.4             # facing away when chest . reference < -tau (Eq. 4; references in rule_engine.yaml)
+  min_frontality: 0.2        # below this the shoulder line is too foreshortened to read a facing sign
+kinematics:
+  smooth_slots: 3            # central-difference window for velocities
+  airborne_speed_bh_s: 0.8   # both feet off support while descending faster than this = airborne (Eq. 6)
+  descent_band: [0.05, 0.95] # t range (climbing axis) where "on the steps" applies for the descent features
+context:
+  t_ground: -0.25            # climbing-axis bands, as in the rule engine
+  t_door: 0.85
+  t_cab: 1.3
+  lat_max: 3.0
+primary:
+  min_structure_overlap: 0.02
+masks:
+  consensus_stride: 10       # every 10th ok slot of the sequence votes
+  consensus_vote: 0.5
+  min_structure_px: 20000    # below this the mount's masks are unreliable
+engine:
+  source: data/processed/raw_engine   # the rule engine's per-frame pass, read-only

@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{In-domain cross-validation of the six main systems (area under the precision--recall curve, PR-AUC).}
+\label{tab:cv}
+
+\begin{tabular}{@{}>{\raggedright\arraybackslash}m{1.48cm}ccccc@{}}
+\toprule
+System & \shortstack{PR-AUC\\{}[95\,\% CI]} & AUROC & \shortstack{Climbs:\\frozen\\{}[clip]} & \shortstack{$\Delta$\\{}[95\,\% CI]} & \shortstack{$p$\\{}[Holm $p$]}\\
+\midrule
+Rule engine & \shortstack{0.794\\{}[0.712, 0.840]} & 0.895 & \shortstack{0.894\\{}[0.810]} & \shortstack{$-$0.039\\{}[$-$0.091, $-$0.017]} & \shortstack{0.021\\{}[0.250*]}\\[1pt]
+Gradient boosting & \shortstack{0.831\\{}[0.754, 0.874]} & 0.933 & \shortstack{0.935\\{}[0.808]} & \shortstack{$-$0.002\\{}[$-$0.058, +0.029]} & \shortstack{0.926\\{}[1.000]}\\[1pt]
+Episode Transformer, retrained & \shortstack{0.851\\{}[0.801, 0.904]} & 0.938 & \shortstack{0.922\\{}[0.847]} & \shortstack{+0.018\\{}[$-$0.009, +0.048]} & \shortstack{0.592\\{}[1.000]}\\[1pt]
+Mean-pooling encoder & \shortstack{0.793\\{}[0.727, 0.844]} & 0.890 & \shortstack{0.904\\{}[0.809]} & \shortstack{$-$0.039\\{}[$-$0.100, $-$0.001]} & \shortstack{0.333\\{}[1.000*]}\\[1pt]
+Temporal model & \shortstack{0.833\\{}[0.783, 0.891]} & 0.896 & \shortstack{0.921\\{}[0.787]} & — & —\\[1pt]
+Pretrained variant & \shortstack{0.825\\{}[0.788, 0.880]} & 0.902 & \shortstack{0.893\\{}[0.794]} & \shortstack{$-$0.008\\{}[$-$0.028, +0.026]} & \shortstack{0.660\\{}[1.000]}\\[1pt]
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}{\scriptsize Development pool, 1,823 units (320 high risk, 39 time blocks), five block-grouped folds, corrected runs; pooled values of the first seed with 95 \% cluster-bootstrap intervals over blocks. Climbs (post hoc): PR-AUC on the 94 whole climbs of the pool against the frozen dashboard reference (44 high risk) and, in brackets, against the label derived from the rater's clips where one exists (69 of 94 climbs; dashboard label otherwise; 40 high risk). $\Delta$: system minus temporal model; p: Nadeau–Bengio corrected t-test, with the Holm-adjusted p within the pre-specified family in brackets (*post hoc contrasts added to the family). All systems and ablations: Supplementary Table \ref{S-cvfull}.}
+\end{table}

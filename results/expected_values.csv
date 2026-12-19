@@ -1,0 +1,452 @@
+location,quoted_value,metric_path,transform
+manuscript: title/abstract,164,/features/channels_per_frame,value
+manuscript: title/abstract,"2,122",/dataset/units,value
+manuscript: title/abstract,347,/dataset/high,value
+manuscript: title/abstract,0.79,/results_in_domain/systems/B0/auprc,value
+manuscript: title/abstract,0.78,/results_in_domain/systems/B5/auprc_lo,value
+manuscript: title/abstract,0.86,/model/per_fold/fold3/n_params,millions
+manuscript: title/abstract,0.90,/model/recall_target,value
+manuscript: title/abstract,0.11,/dataset/per_camera/mevo_B/high_share,value
+manuscript: Introduction,20,/dataset/per_camera/door_A/high_share,percent
+manuscript: Introduction,65,/perception/contact/per_camera_dev_ge3/mevo_A,percent
+manuscript: Introduction,164,/features/channels_per_frame,value
+manuscript: Materials and Data Collection,"2,122",/dataset/units,value
+manuscript: Field recordings,65,/perception/contact/per_camera_dev_ge3/mevo_A,percent
+manuscript: Field recordings,180,/dataset/door_camera/field_of_view_deg,value
+manuscript: Field recordings,76,/dataset/incab_camera/field_of_view_deg,value
+manuscript: Field recordings,13,/dataset/per_camera/door_B1/units,value
+manuscript: Field recordings,60,/dataset/sequences,value
+manuscript: Field recordings,"74,542",/dataset/frames,value
+manuscript: Field recordings,2.07,/dataset/footage_hours,value
+manuscript: Field recordings,"58,796",/dataset/frames_with_person,value
+"manuscript: Units, labels and rater reliability",3.1,/dataset/clip_seconds,value
+"manuscript: Units, labels and rater reliability",31,/dataset/clip_frames,value
+"manuscript: Units, labels and rater reliability",5.7,/dataset/episode_median_seconds,value
+"manuscript: Units, labels and rater reliability","2,122",/dataset/units,value
+"manuscript: Units, labels and rater reliability",190,/analyses/amendment3/descriptives/A1/distinct_climb_events_with_a_unit,value
+"manuscript: Units, labels and rater reliability","2,122",/dataset/units,value
+"manuscript: Units, labels and rater reliability",122,/dataset/episodes,value
+"manuscript: Units, labels and rater reliability",347,/dataset/high,value
+"manuscript: Units, labels and rater reliability","2,122",/dataset/units,value
+"manuscript: Units, labels and rater reliability",16.4,/dataset/high_share,percent
+"manuscript: Units, labels and rater reliability",0.79,/results_in_domain/systems/B0/auprc,value
+"manuscript: Units, labels and rater reliability",0.62,/model/per_fold/fold4/encoder_params,millions
+"manuscript: Units, labels and rater reliability",0.93,/results_in_domain/systems/B1/auprc,value
+manuscript: Perception frontend and model selection,0.400,/perception/mask_ap_grouped_mean,value
+manuscript: Perception frontend and model selection,0.718,/perception/keypoint_ap_grouped_mean,value
+manuscript: Perception frontend and model selection,39,/dataset/dev_pool/blocks,value
+manuscript: Geometric feature layer and rule engine,164,/features/channels_per_frame,value
+manuscript: Geometric feature layer and rule engine,13,/dataset/per_camera/door_B1/units,value
+manuscript: Geometric feature layer and rule engine,164,/features/channels_per_frame,value
+manuscript: Geometric feature layer and rule engine,0.2,/dataset/high_share,value
+manuscript: Geometric feature layer and rule engine,257,/perception/contact/dev_frames,value
+manuscript: Geometric feature layer and rule engine,0.20,/dataset/per_camera/door_A/high_share,value
+manuscript: Scorers and comparison systems,20,/dataset/per_camera/door_A/high_share,percent
+"manuscript: Calibration, threshold and verdict deferral",0.90,/model/recall_target,value
+"manuscript: Calibration, threshold and verdict deferral",0.779,/results_in_domain/systems/B5_mb_frozen/auprc_lo,value
+"manuscript: Calibration, threshold and verdict deferral",0.833,/results_in_domain/systems/B5/auprc,value
+manuscript: Evaluation Protocols and Statistical Analysis,"1,823",/dataset/dev_pool/units,value
+manuscript: Evaluation Protocols and Statistical Analysis,320,/dataset/dev_pool/high,value
+manuscript: Evaluation Protocols and Statistical Analysis,39,/dataset/dev_pool/blocks,value
+manuscript: Evaluation Protocols and Statistical Analysis,652,/dataset/per_camera/door_A/units,value
+manuscript: Evaluation Protocols and Statistical Analysis,371,/dataset/per_camera/door_B2/units,value
+manuscript: Evaluation Protocols and Statistical Analysis,526,/dataset/per_camera/mevo_A/units,value
+manuscript: Evaluation Protocols and Statistical Analysis,560,/dataset/per_camera/mevo_B/units,value
+manuscript: Evaluation Protocols and Statistical Analysis,320,/dataset/dev_pool/high,value
+manuscript: Evaluation Protocols and Statistical Analysis,39,/dataset/dev_pool/blocks,value
+manuscript: In-domain cross-validation,0.833,/results_in_domain/systems/B5/auprc,value
+manuscript: In-domain cross-validation,0.783,/results_in_domain/systems/B5/auprc_lo,value
+manuscript: In-domain cross-validation,0.891,/results_in_domain/systems/B5/auprc_hi,value
+manuscript: In-domain cross-validation,0.831,/results_in_domain/systems/B3/auprc,value
+manuscript: In-domain cross-validation,0.629,/results_in_domain/systems/B5/precision,value
+manuscript: In-domain cross-validation,0.831,/results_in_domain/systems/B3/auprc,value
+manuscript: In-domain cross-validation,0.794,/results_in_domain/systems/B0/auprc,value
+manuscript: In-domain cross-validation,0.021,/results_in_domain/ablations/B5_mb_frozen/diff,absolute
+manuscript: In-domain cross-validation,0.023,/results_in_domain/comparisons/A3 − B5/hi,value
+manuscript: In-domain cross-validation,0.813,/results_in_domain/systems/B5_tr/auprc,value
+manuscript: In-domain cross-validation,0.844,/results_in_domain/systems/B0/recall,value
+manuscript: In-domain cross-validation,0.764,/perception/keypoint_ap_test_folder,value
+manuscript: In-domain cross-validation,0.821,/results_in_domain/systems/B5_mb_ft/auprc_hi,value
+manuscript: In-domain cross-validation,69,/dataset/fixed_test_set/episodes,value
+manuscript: In-domain cross-validation,0.021,/results_in_domain/ablations/B5_mb_frozen/diff,absolute
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.698,/results_camera/systems/B5/mevo_B/auprc,value
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.107,/dataset/per_camera/mevo_B/high_share,value
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.708,/results_camera/systems/B0/mevo_B/auprc,value
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.637,/results_camera/systems/B0/mevo_A/auprc,value
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.818,/results_tractor/trainA_scored_on_B/systems/B0/auprc,value
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.806,/results_tractor/trainB_scored_on_A/systems/B3/auprc,value
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.90,/model/recall_target,value
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.60,/perception/mask_ap_test_folder,value
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.99,/results_camera/systems/B3/door_B2/hi,value
+manuscript: Generalization to a held-out camera position and a held-out tractor,0.149,/analyses/amendment3/analyses/A3_calibration/d1/B4/per_fold/fold3/threshold,value
+"manuscript: Sensing limits, subgroups and error audit",0.970,/results_camera/systems/A2/door_B2/hi,value
+"manuscript: Sensing limits, subgroups and error audit",0.852,/results_in_domain/ablations/B5_tr/p_corrected_t,value
+"manuscript: Sensing limits, subgroups and error audit",0.939,/results_camera/channel_group_isolating_ablation/Kinematics/door_B2,value
+"manuscript: Sensing limits, subgroups and error audit",0.514,/results_fixed_test/systems/B3/auprc,value
+"manuscript: Sensing limits, subgroups and error audit",20,/dataset/per_camera/door_A/high_share,percent
+"manuscript: Sensing limits, subgroups and error audit",31,/dataset/clip_frames,value
+"manuscript: Sensing limits, subgroups and error audit",0.794,/results_in_domain/systems/B0/auprc,value
+"manuscript: Sensing limits, subgroups and error audit",0.014,/results_in_domain/ablations/B5_gru/diff,absolute
+"manuscript: Sensing limits, subgroups and error audit",320,/dataset/dev_pool/high,value
+"manuscript: Sensing limits, subgroups and error audit",32,/model/batch_size,value
+"manuscript: Sensing limits, subgroups and error audit",0.90,/model/recall_target,value
+manuscript: Verdict deferral,90,/model/recall_target,percent
+manuscript: Verdict deferral,0.098,/results_in_domain/systems/A4/auprc_sd,value
+manuscript: Verdict deferral,0.90,/model/recall_target,value
+manuscript: Verdict deferral,0.844,/results_in_domain/systems/B0/recall,value
+manuscript: Verdict deferral,0.741,/analyses/amendment3/analyses/D6_conformal/in_domain/alpha_0.10_marginal/coverage_high,value
+manuscript: Verdict deferral,0.109,/results_in_domain/systems/B5/auprc_sd,value
+manuscript: Verdict deferral,0.500,/perception/contact/per_camera_dev_ge3/door_B2,value
+manuscript: Pilots and runtime,0.86,/model/per_fold/fold3/n_params,millions
+manuscript: Pilots and runtime,3.1,/dataset/clip_seconds,value
+manuscript: What the evaluation showed,0.79,/results_in_domain/systems/B0/auprc,value
+manuscript: What the evaluation showed,0.86,/model/per_fold/fold3/n_params,millions
+manuscript: What the evaluation showed,320,/dataset/dev_pool/high,value
+manuscript: What the evaluation showed,31,/dataset/clip_frames,value
+manuscript: Limitations,122,/dataset/episodes,value
+manuscript: Ethics statement,31,/dataset/clip_frames,value
+table: table1_dataset_and_reliability,0.2,/dataset/high_share,value
+table: table1_dataset_and_reliability,180,/dataset/door_camera/field_of_view_deg,value
+table: table1_dataset_and_reliability,76,/dataset/incab_camera/field_of_view_deg,value
+table: table1_dataset_and_reliability,2.07,/dataset/footage_hours,value
+table: table1_dataset_and_reliability,60,/dataset/sequences,value
+table: table1_dataset_and_reliability,"74,542",/dataset/frames,value
+table: table1_dataset_and_reliability,"58,796",/dataset/frames_with_person,value
+table: table1_dataset_and_reliability,3.1,/dataset/clip_seconds,value
+table: table1_dataset_and_reliability,31,/dataset/clip_frames,value
+table: table1_dataset_and_reliability,122,/dataset/episodes,value
+table: table1_dataset_and_reliability,5.7,/dataset/episode_median_seconds,value
+table: table1_dataset_and_reliability,"2,122",/dataset/units,value
+table: table1_dataset_and_reliability,347,/dataset/high,value
+table: table1_dataset_and_reliability,16.4,/dataset/high_share,percent
+table: table1_dataset_and_reliability,652,/dataset/per_camera/door_A/units,value
+table: table1_dataset_and_reliability,19.6,/dataset/per_camera/door_A/high_share,percent
+table: table1_dataset_and_reliability,371,/dataset/per_camera/door_B2/units,value
+table: table1_dataset_and_reliability,73,/dataset/per_camera/door_B2/high,value
+table: table1_dataset_and_reliability,19.7,/dataset/per_camera/door_B2/high_share,percent
+table: table1_dataset_and_reliability,0.50,/perception/contact/per_camera_dev_ge3/door_B2,value
+table: table1_dataset_and_reliability,526,/dataset/per_camera/mevo_A/units,value
+table: table1_dataset_and_reliability,16.3,/dataset/per_camera/mevo_A/high_share,percent
+table: table1_dataset_and_reliability,0.65,/perception/contact/per_camera_dev_ge3/mevo_A,value
+table: table1_dataset_and_reliability,560,/dataset/per_camera/mevo_B/units,value
+table: table1_dataset_and_reliability,60,/dataset/sequences,value
+table: table1_dataset_and_reliability,10.7,/dataset/per_camera/mevo_B/high_share,percent
+table: table1_dataset_and_reliability,0.20,/dataset/per_camera/door_A/high_share,value
+table: table1_dataset_and_reliability,13,/dataset/per_camera/door_B1/units,value
+table: table1_dataset_and_reliability,"2,122",/dataset/units,value
+table: table1_dataset_and_reliability,347,/dataset/high,value
+table: table1_dataset_and_reliability,16.4,/dataset/high_share,percent
+table: table1_dataset_and_reliability,"2,122",/dataset/units,value
+table: table1_dataset_and_reliability,"2,109",/dataset/four_camera_units,value
+table: table1_dataset_and_reliability,347,/dataset/high,value
+table: table1_dataset_and_reliability,13,/dataset/per_camera/door_B1/units,value
+table: table1_dataset_and_reliability,"1,823",/dataset/dev_pool/units,value
+table: table1_dataset_and_reliability,320,/dataset/dev_pool/high,value
+table: table1_dataset_and_reliability,39,/dataset/dev_pool/blocks,value
+table: table1_dataset_and_reliability,"2,122",/dataset/units,value
+table: table1_dataset_and_reliability,285,/dataset/fixed_test_blocks_units/units,value
+table: table1_dataset_and_reliability,14,/dataset/straddlers_excluded/units,value
+table: table1_dataset_and_reliability,63,/dataset/fixed_test_set/labelled_climbs,value
+table: table1_dataset_and_reliability,69,/dataset/fixed_test_set/episodes,value
+table: table1_dataset_and_reliability,257,/perception/contact/dev_frames,value
+table: table1_dataset_and_reliability,89,/perception/contact/per_camera_dev_n/door_A,value
+table: table1_dataset_and_reliability,54,/perception/contact/per_camera_dev_n/door_B2,value
+table: table2_in_domain_cv_and_ablations,0.794,/results_in_domain/systems/B0/auprc,value
+table: table2_in_domain_cv_and_ablations,0.712,/results_in_domain/systems/B0/auprc_lo,value
+table: table2_in_domain_cv_and_ablations,0.844,/results_in_domain/systems/B0/recall,value
+table: table2_in_domain_cv_and_ablations,0.507,/results_in_domain/systems/B0/precision,value
+table: table2_in_domain_cv_and_ablations,0.633,/results_in_domain/systems/B0/f1,value
+table: table2_in_domain_cv_and_ablations,0.831,/results_in_domain/systems/B3/auprc,value
+table: table2_in_domain_cv_and_ablations,0.754,/results_in_domain/systems/B3/auprc_lo,value
+table: table2_in_domain_cv_and_ablations,0.933,/results_in_domain/systems/B3/auroc,value
+table: table2_in_domain_cv_and_ablations,0.480,/results_in_domain/systems/B3/precision,value
+table: table2_in_domain_cv_and_ablations,0.621,/results_in_domain/systems/B3/f1,value
+table: table2_in_domain_cv_and_ablations,0.031,/results_in_domain/comparisons/A1 − B5/diff,absolute
+table: table2_in_domain_cv_and_ablations,0.831,/results_in_domain/systems/B3/auprc,value
+table: table2_in_domain_cv_and_ablations,0.781,/results_in_domain/systems/B5_mb_ft/auprc,value
+table: table2_in_domain_cv_and_ablations,0.023,/results_in_domain/comparisons/A3 − B5/hi,value
+table: table2_in_domain_cv_and_ablations,0.663,/results_in_domain/systems/abl_nokp/f1,value
+table: table2_in_domain_cv_and_ablations,0.876,/results_camera/systems/A1/mevo_B/hi,value
+table: table2_in_domain_cv_and_ablations,0.912,/results_camera/channel_group_isolating_ablation/Facing/door_A,value
+table: table2_in_domain_cv_and_ablations,0.821,/results_in_domain/systems/B5_mb_ft/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.869,/results_in_domain/systems/B1/auprc_lo,value
+table: table2_in_domain_cv_and_ablations,0.880,/results_in_domain/systems/B6/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.500,/perception/contact/per_camera_dev_ge3/door_B2,value
+table: table2_in_domain_cv_and_ablations,0.009,/results_in_domain/comparisons/B5 − B2/hi,value
+table: table2_in_domain_cv_and_ablations,0.933,/results_in_domain/systems/B3/auroc,value
+table: table2_in_domain_cv_and_ablations,0.791,/results_in_domain/systems/A2/auprc_lo,value
+table: table2_in_domain_cv_and_ablations,0.009,/results_in_domain/comparisons/B5 − B2/hi,value
+table: table2_in_domain_cv_and_ablations,0.029,/results_in_domain/comparisons/B5 − B3/lo,absolute
+table: table2_in_domain_cv_and_ablations,0.012,/results_in_domain/comparisons/A2 − B5/diff,value
+table: table2_in_domain_cv_and_ablations,0.005,/results_in_domain/comparisons/A1 − B5/hi,value
+table: table2_in_domain_cv_and_ablations,0.821,/results_in_domain/systems/B5_mb_ft/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.663,/results_in_domain/systems/abl_nokp/f1,value
+table: table2_in_domain_cv_and_ablations,0.992,/results_camera/systems/B3/door_B2/hi,value
+table: table2_in_domain_cv_and_ablations,0.808,/results_tractor/trainB_scored_on_A/systems/B2/auprc,value
+table: table2_in_domain_cv_and_ablations,0.876,/results_camera/systems/A1/mevo_B/hi,value
+table: table2_in_domain_cv_and_ablations,0.013,/results_in_domain/comparisons/A4 − B5/hi,value
+table: table2_in_domain_cv_and_ablations,0.031,/results_in_domain/comparisons/A1 − B5/diff,absolute
+table: table2_in_domain_cv_and_ablations,0.815,/results_in_domain/systems/B4/auprc_mean,value
+table: table2_in_domain_cv_and_ablations,0.758,/results_in_domain/systems/B5_tr/auprc_lo,value
+table: table2_in_domain_cv_and_ablations,0.898,/results_in_domain/systems/B5_mb_frozen/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.872,/results_in_domain/systems/A4/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.006,/results_in_domain/comparisons/A5 − B5/hi,absolute
+table: table2_in_domain_cv_and_ablations,0.822,/results_in_domain/systems/A4/auprc,value
+table: table2_in_domain_cv_and_ablations,0.018,/results_in_domain/comparisons/B5 − B2/diff,absolute
+table: table2_in_domain_cv_and_ablations,0.887,/results_camera/systems/A6/mevo_B/hi,value
+table: table2_in_domain_cv_and_ablations,0.586,/results_tractor/trainA_scored_on_B/systems/A6/lo,value
+table: table2_in_domain_cv_and_ablations,0.012,/results_in_domain/comparisons/A2 − B5/diff,value
+table: table2_in_domain_cv_and_ablations,0.885,/results_camera/systems/A2/door_A/auprc,value
+table: table2_in_domain_cv_and_ablations,0.500,/perception/contact/per_camera_dev_ge3/door_B2,value
+table: table2_in_domain_cv_and_ablations,0.031,/results_in_domain/comparisons/A1 − B5/diff,absolute
+table: table2_in_domain_cv_and_ablations,0.021,/results_in_domain/ablations/B5_mb_frozen/diff,absolute
+table: table2_in_domain_cv_and_ablations,0.459,/results_in_domain/systems/B5_mb_ft/precision,value
+table: table2_in_domain_cv_and_ablations,0.898,/results_in_domain/systems/B5_mb_frozen/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.897,/results_in_domain/systems/B5_tcn/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.480,/results_in_domain/systems/B3/precision,value
+table: table2_in_domain_cv_and_ablations,0.009,/results_in_domain/comparisons/B5 − B2/hi,value
+table: table2_in_domain_cv_and_ablations,0.815,/results_in_domain/systems/B4/auprc_mean,value
+table: table2_in_domain_cv_and_ablations,0.869,/results_in_domain/systems/B1/auprc_lo,value
+table: table2_in_domain_cv_and_ablations,0.639,/results_camera/channel_group_isolating_ablation/Rule engine/mevo_B,value
+table: table2_in_domain_cv_and_ablations,0.006,/results_in_domain/comparisons/A5 − B5/hi,absolute
+table: table2_in_domain_cv_and_ablations,0.797,/results_in_domain/systems/abl_noeng/auprc,value
+table: table2_in_domain_cv_and_ablations,0.872,/results_in_domain/systems/A4/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.891,/results_in_domain/systems/B5/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.019,/results_in_domain/ablations/abl_noaux/diff,absolute
+table: table2_in_domain_cv_and_ablations,0.031,/results_in_domain/comparisons/A1 − B5/diff,absolute
+table: table2_in_domain_cv_and_ablations,0.286,/results_camera/systems/B0/mevo_A/lo,value
+table: table2_in_domain_cv_and_ablations,0.887,/results_camera/systems/A6/mevo_B/hi,value
+table: table2_in_domain_cv_and_ablations,0.728,/results_in_domain/systems/A6/f1,value
+table: table2_in_domain_cv_and_ablations,0.041,/results_in_domain/comparisons/B2 − B1/lo,absolute
+table: table2_in_domain_cv_and_ablations,0.009,/results_in_domain/comparisons/B5 − B2/hi,value
+table: table2_in_domain_cv_and_ablations,0.774,/results_camera/systems/B0/mevo_A/hi,value
+table: table2_in_domain_cv_and_ablations,"1,823",/dataset/dev_pool/units,value
+table: table2_in_domain_cv_and_ablations,320,/dataset/dev_pool/high,value
+table: table2_in_domain_cv_and_ablations,39,/dataset/dev_pool/blocks,value
+table: table2_in_domain_cv_and_ablations,0.90,/model/recall_target,value
+table: table2_in_domain_cv_and_ablations,0.929,/results_in_domain/systems/B1/auprc,value
+table: table2_in_domain_cv_and_ablations,0.869,/results_in_domain/systems/B1/auprc_lo,value
+table: table2_in_domain_cv_and_ablations,0.974,/results_in_domain/systems/B1/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.003,/results_in_domain/comparisons/A3 − B5/diff,absolute
+table: table2_in_domain_cv_and_ablations,0.821,/results_in_domain/systems/B5_mb_ft/auprc_hi,value
+table: table2_in_domain_cv_and_ablations,0.029,/results_in_domain/comparisons/B5 − B3/lo,absolute
+table: table2_in_domain_cv_and_ablations,0.008,/results_in_domain/comparisons/B6 − B5/diff,absolute
+table: table2_in_domain_cv_and_ablations,0.012,/results_in_domain/comparisons/A2 − B5/diff,value
+table: table3_out_of_domain_generalization,0.196,/dataset/per_camera/door_A/high_share,value
+table: table3_out_of_domain_generalization,0.197,/dataset/per_camera/door_B2/high_share,value
+table: table3_out_of_domain_generalization,0.163,/dataset/per_camera/mevo_A/high_share,value
+table: table3_out_of_domain_generalization,0.107,/dataset/per_camera/mevo_B/high_share,value
+table: table3_out_of_domain_generalization,652,/dataset/per_camera/door_A/units,value
+table: table3_out_of_domain_generalization,371,/dataset/per_camera/door_B2/units,value
+table: table3_out_of_domain_generalization,73,/dataset/per_camera/door_B2/high,value
+table: table3_out_of_domain_generalization,526,/dataset/per_camera/mevo_A/units,value
+table: table3_out_of_domain_generalization,560,/dataset/per_camera/mevo_B/units,value
+table: table3_out_of_domain_generalization,60,/dataset/sequences,value
+table: table3_out_of_domain_generalization,0.937,/results_camera/systems/B0/door_A/hi,value
+table: table3_out_of_domain_generalization,0.938,/results_in_domain/systems/B2/auroc,value
+table: table3_out_of_domain_generalization,0.637,/results_camera/systems/B0/mevo_A/auprc,value
+table: table3_out_of_domain_generalization,0.286,/results_camera/systems/B0/mevo_A/lo,value
+table: table3_out_of_domain_generalization,0.774,/results_camera/systems/B0/mevo_A/hi,value
+table: table3_out_of_domain_generalization,0.708,/results_camera/systems/B0/mevo_B/auprc,value
+table: table3_out_of_domain_generalization,0.463,/results_camera/systems/B0/mevo_B/lo,value
+table: table3_out_of_domain_generalization,0.822,/results_in_domain/systems/A4/auprc,value
+table: table3_out_of_domain_generalization,0.897,/results_in_domain/systems/B5_tcn/auprc_hi,value
+table: table3_out_of_domain_generalization,0.958,/results_in_domain/ablations/B5_tcn/p_corrected_t,value
+table: table3_out_of_domain_generalization,0.932,/results_camera/systems/B3/door_B2/lo,value
+table: table3_out_of_domain_generalization,0.992,/results_camera/systems/B3/door_B2/hi,value
+table: table3_out_of_domain_generalization,0.720,/results_camera/systems/B3/mevo_A/auprc,value
+table: table3_out_of_domain_generalization,0.335,/results_camera/systems/B3/mevo_A/lo,value
+table: table3_out_of_domain_generalization,0.627,/results_camera/systems/B3/mevo_B/lo,value
+table: table3_out_of_domain_generalization,0.929,/results_in_domain/systems/B1/auprc,value
+table: table3_out_of_domain_generalization,0.982,/results_camera/systems/A4/door_B2/hi,value
+table: table3_out_of_domain_generalization,0.831,/results_in_domain/systems/B3/auprc,value
+table: table3_out_of_domain_generalization,0.898,/results_in_domain/systems/B5_mb_frozen/auprc_hi,value
+table: table3_out_of_domain_generalization,0.902,/results_in_domain/systems/B6/auroc,value
+table: table3_out_of_domain_generalization,0.727,/results_in_domain/systems/B4/auprc_lo,value
+table: table3_out_of_domain_generalization,0.322,/model/per_fold/fold4/encoder_cfg_run/dropout,value
+table: table3_out_of_domain_generalization,0.852,/results_in_domain/ablations/B5_tr/p_corrected_t,value
+table: table3_out_of_domain_generalization,0.720,/results_camera/systems/B3/mevo_A/auprc,value
+table: table3_out_of_domain_generalization,0.879,/results_camera/systems/A2/mevo_B/hi,value
+table: table3_out_of_domain_generalization,0.879,/results_camera/systems/A2/mevo_B/hi,value
+table: table3_out_of_domain_generalization,0.941,/results_camera/systems/A2/door_A/hi,value
+table: table3_out_of_domain_generalization,0.982,/results_camera/systems/A4/door_B2/hi,value
+table: table3_out_of_domain_generalization,0.949,/results_camera/systems/A5/door_B2/auprc,value
+table: table3_out_of_domain_generalization,0.890,/results_in_domain/systems/B4/auroc,value
+table: table3_out_of_domain_generalization,0.883,/results_in_domain/systems/B5_mb_ft/auroc,value
+table: table3_out_of_domain_generalization,0.595,/perception/mask_ap_test_folder,value
+table: table3_out_of_domain_generalization,0.913,/results_in_domain/systems/abl_noaux/auroc,value
+table: table3_out_of_domain_generalization,0.970,/results_camera/systems/A2/door_B2/hi,value
+table: table3_out_of_domain_generalization,0.949,/results_camera/systems/A5/door_B2/auprc,value
+table: table3_out_of_domain_generalization,0.986,/results_camera/systems/B3/door_B2/recall,value
+table: table3_out_of_domain_generalization,0.913,/results_in_domain/systems/abl_noaux/auroc,value
+table: table3_out_of_domain_generalization,0.887,/results_camera/systems/A6/mevo_B/hi,value
+table: table3_out_of_domain_generalization,0.900,/model/recall_target,value
+table: table3_out_of_domain_generalization,0.807,/results_in_domain/systems/abl_pose/auprc_lo,value
+table: table3_out_of_domain_generalization,63,/dataset/fixed_test_set/labelled_climbs,value
+table: table3_out_of_domain_generalization,0.818,/results_tractor/trainA_scored_on_B/systems/B0/auprc,value
+table: table3_out_of_domain_generalization,0.885,/results_camera/systems/A2/door_A/auprc,value
+table: table3_out_of_domain_generalization,0.626,/results_tractor/trainB_scored_on_A/systems/B0/lo,value
+table: table3_out_of_domain_generalization,0.797,/results_in_domain/systems/abl_noeng/auprc,value
+table: table3_out_of_domain_generalization,0.919,/results_in_domain/systems/A3/auroc,value
+table: table3_out_of_domain_generalization,0.806,/results_tractor/trainB_scored_on_A/systems/B3/auprc,value
+table: table3_out_of_domain_generalization,0.649,/results_in_domain/systems/A4/f1,value
+table: table3_out_of_domain_generalization,0.883,/results_in_domain/systems/B5_mb_ft/auroc,value
+table: table3_out_of_domain_generalization,0.514,/results_fixed_test/systems/B3/auprc,value
+table: table3_out_of_domain_generalization,0.183,/results_fixed_test/systems/B3/lo,value
+table: table3_out_of_domain_generalization,0.592,/results_in_domain/comparisons/B5 − B2/p_corrected_t,value
+table: table3_out_of_domain_generalization,0.726,/results_camera/systems/A4/mevo_B/auprc,value
+table: table3_out_of_domain_generalization,0.772,/results_in_domain/systems/B4/recall,value
+table: table3_out_of_domain_generalization,0.900,/model/recall_target,value
+table: table3_out_of_domain_generalization,0.688,/results_camera/channel_group_isolating_ablation/Keypoints/mevo_A,value
+table: table3_out_of_domain_generalization,0.900,/model/recall_target,value
+table: table3_out_of_domain_generalization,0.649,/results_in_domain/systems/A4/f1,value
+table: table3_out_of_domain_generalization,0.799,/results_in_domain/comparisons/A4 − B5/p_corrected_t,value
+table: table3_out_of_domain_generalization,0.646,/results_tractor/trainA_scored_on_B/systems/A6/auprc,value
+table: table3_out_of_domain_generalization,0.926,/results_in_domain/comparisons/B5 − B3/p_corrected_t,value
+table: table3_out_of_domain_generalization,0.688,/results_camera/channel_group_isolating_ablation/Keypoints/mevo_A,value
+table: table3_out_of_domain_generalization,0.883,/results_in_domain/systems/B5_mb_ft/auroc,value
+table: table3_out_of_domain_generalization,0.728,/results_in_domain/systems/A6/f1,value
+table: table3_out_of_domain_generalization,0.317,/results_fixed_test/systems/B1/lo,value
+table: table3_out_of_domain_generalization,0.986,/results_camera/systems/B3/door_B2/recall,value
+table: table3_out_of_domain_generalization,13,/dataset/per_camera/door_B1/units,value
+table: table3_out_of_domain_generalization,63,/dataset/fixed_test_set/labelled_climbs,value
+table: table4_conformal_deferral_and_pilots,0.90,/model/recall_target,value
+table: table4_conformal_deferral_and_pilots,0.885,/results_camera/systems/A2/door_A/auprc,value
+table: table4_conformal_deferral_and_pilots,0.900,/model/recall_target,value
+table: table4_conformal_deferral_and_pilots,0.098,/results_in_domain/systems/A4/auprc_sd,value
+table: table4_conformal_deferral_and_pilots,0.725,/results_tractor/trainA_scored_on_B/systems/A7/lo,value
+table: table4_conformal_deferral_and_pilots,0.814,/results_in_domain/systems/abl_noaux/auprc,value
+table: table4_conformal_deferral_and_pilots,0.048,/results_in_domain/comparisons/B5 − B2/lo,absolute
+table: table4_conformal_deferral_and_pilots,0.005,/results_in_domain/comparisons/A1 − B5/hi,value
+table: table4_conformal_deferral_and_pilots,0.900,/model/recall_target,value
+table: table4_conformal_deferral_and_pilots,0.807,/results_in_domain/systems/abl_pose/auprc_lo,value
+table: table4_conformal_deferral_and_pilots,0.793,/results_in_domain/systems/B0/auprc_mean,value
+table: table4_conformal_deferral_and_pilots,0.122,/results_in_domain/systems/B0/auprc_sd,value
+table: table4_conformal_deferral_and_pilots,0.003,/results_in_domain/comparisons/A3 − B5/diff,absolute
+table: table4_conformal_deferral_and_pilots,0.90,/model/recall_target,value
+table: table4_conformal_deferral_and_pilots,652,/dataset/per_camera/door_A/units,value
+table: table4_conformal_deferral_and_pilots,0.90,/model/recall_target,value
+table: table4_conformal_deferral_and_pilots,0.980,/results_camera/systems/A5/door_B2/hi,value
+table: table4_conformal_deferral_and_pilots,371,/dataset/per_camera/door_B2/units,value
+table: table4_conformal_deferral_and_pilots,0.90,/model/recall_target,value
+table: table4_conformal_deferral_and_pilots,0.938,/results_in_domain/systems/B2/auroc,value
+table: table4_conformal_deferral_and_pilots,0.822,/results_in_domain/systems/A4/auprc,value
+table: table4_conformal_deferral_and_pilots,0.984,/results_camera/systems/B5/door_A/recall,value
+table: table4_conformal_deferral_and_pilots,526,/dataset/per_camera/mevo_A/units,value
+table: table4_conformal_deferral_and_pilots,0.90,/model/recall_target,value
+table: table4_conformal_deferral_and_pilots,560,/dataset/per_camera/mevo_B/units,value
+table: table4_conformal_deferral_and_pilots,0.90,/model/recall_target,value
+table: table4_conformal_deferral_and_pilots,0.107,/dataset/per_camera/mevo_B/high_share,value
+table: table4_conformal_deferral_and_pilots,0.029,/results_in_domain/comparisons/B5 − B3/lo,absolute
+table: table4_conformal_deferral_and_pilots,0.663,/results_in_domain/systems/abl_nokp/f1,value
+table: table4_conformal_deferral_and_pilots,0.670,/results_tractor/trainB_scored_on_A/systems/A6/lo,value
+table: table4_conformal_deferral_and_pilots,0.016,/results_in_domain/ablations/abl_pose/lo,absolute
+table: table4_conformal_deferral_and_pilots,0.029,/results_in_domain/comparisons/B5 − B3/lo,absolute
+table: table4_conformal_deferral_and_pilots,0.023,/results_in_domain/comparisons/A3 − B5/hi,value
+table: table4_conformal_deferral_and_pilots,0.003,/results_in_domain/comparisons/A3 − B5/diff,absolute
+table: table4_conformal_deferral_and_pilots,0.649,/results_in_domain/systems/A4/f1,value
+table: table4_conformal_deferral_and_pilots,0.006,/results_in_domain/comparisons/A5 − B5/hi,absolute
+table: table4_conformal_deferral_and_pilots,20,/dataset/per_camera/door_A/high_share,percent
+table: table4_conformal_deferral_and_pilots,0.016,/results_in_domain/ablations/abl_pose/lo,absolute
+table: table4_conformal_deferral_and_pilots,40,/perception/mask_ap_grouped_mean,percent
+table: table4_conformal_deferral_and_pilots,0.50,/perception/contact/per_camera_dev_ge3/door_B2,value
+table: table4_conformal_deferral_and_pilots,0.78,/results_in_domain/systems/B5/auprc_lo,value
+table: table4_conformal_deferral_and_pilots,0.90,/model/recall_target,value
+table: table4_conformal_deferral_and_pilots,"1,823",/dataset/dev_pool/units,value
+table: table4_conformal_deferral_and_pilots,320,/dataset/dev_pool/high,value
+figure: fig1_architecture,31,/dataset/clip_frames,value
+figure: fig1_architecture,3.1,/dataset/clip_seconds,value
+figure: fig1_architecture,600,/model/max_len_frames,value
+figure: fig1_architecture,0.40,/perception/mask_ap_grouped_mean,value
+figure: fig1_architecture,0.72,/perception/keypoint_ap_grouped_mean,value
+figure: fig1_architecture,164,/features/channels_per_frame,value
+figure: fig1_architecture,13,/dataset/per_camera/door_B1/units,value
+figure: fig1_architecture,0.1,/dataset/per_camera/mevo_B/high_share,value
+figure: fig1_architecture,164,/features/channels_per_frame,value
+figure: fig1_architecture,0.11,/dataset/per_camera/mevo_B/high_share,value
+figure: fig1_architecture,164,/features/channels_per_frame,value
+figure: fig1_architecture,61,/model/tcn/receptive_field_frames_4_blocks,value
+figure: fig1_architecture,"110,016",/model/per_fold/fold1/encoder_params,value
+figure: fig1_architecture,0.32,/model/per_fold/fold1/encoder_cfg_run/dropout,value
+figure: fig1_architecture,0.39,/model/per_fold/fold2/encoder_cfg_run/dropout,value
+figure: fig1_architecture,164,/features/channels_per_frame,value
+figure: fig1_architecture,"845,312",/model/per_fold/fold3/encoder_params,value
+figure: fig1_architecture,0.36,/model/per_fold/fold5/encoder_cfg_run/dropout,value
+figure: fig1_architecture,164,/features/channels_per_frame,value
+figure: fig1_architecture,0.20,/dataset/per_camera/door_A/high_share,value
+figure: fig1_architecture,0.2,/dataset/high_share,value
+figure: fig1_architecture,0.2,/dataset/high_share,value
+figure: fig1_architecture,0.1,/dataset/per_camera/mevo_B/high_share,value
+figure: fig1_architecture,0.90,/model/recall_target,value
+figure: fig1_architecture,32,/model/batch_size,value
+figure: fig1_architecture,20,/dataset/per_camera/door_A/high_share,percent
+figure: fig2_camera_shift_diagnosis,652,/dataset/per_camera/door_A/units,value
+figure: fig2_camera_shift_diagnosis,19.6,/dataset/per_camera/door_A/high_share,percent
+figure: fig2_camera_shift_diagnosis,371,/dataset/per_camera/door_B2/units,value
+figure: fig2_camera_shift_diagnosis,73,/dataset/per_camera/door_B2/high,value
+figure: fig2_camera_shift_diagnosis,19.7,/dataset/per_camera/door_B2/high_share,percent
+figure: fig2_camera_shift_diagnosis,0.50,/perception/contact/per_camera_dev_ge3/door_B2,value
+figure: fig2_camera_shift_diagnosis,526,/dataset/per_camera/mevo_A/units,value
+figure: fig2_camera_shift_diagnosis,16.3,/dataset/per_camera/mevo_A/high_share,percent
+figure: fig2_camera_shift_diagnosis,0.65,/perception/contact/per_camera_dev_ge3/mevo_A,value
+figure: fig2_camera_shift_diagnosis,560,/dataset/per_camera/mevo_B/units,value
+figure: fig2_camera_shift_diagnosis,60,/dataset/sequences,value
+figure: fig2_camera_shift_diagnosis,10.7,/dataset/per_camera/mevo_B/high_share,percent
+figure: fig2_camera_shift_diagnosis,0.20,/dataset/per_camera/door_A/high_share,value
+figure: fig2_camera_shift_diagnosis,13,/dataset/per_camera/door_B1/units,value
+figure: fig2_camera_shift_diagnosis,0.107,/dataset/per_camera/mevo_B/high_share,value
+figure: fig2_camera_shift_diagnosis,0.929,/results_in_domain/systems/B1/auprc,value
+figure: fig2_camera_shift_diagnosis,0.933,/results_in_domain/systems/B3/auroc,value
+figure: fig2_camera_shift_diagnosis,0.642,/results_in_domain/systems/abl_mean/f1,value
+figure: fig2_camera_shift_diagnosis,0.906,/results_in_domain/systems/A2/auprc_hi,value
+figure: fig2_camera_shift_diagnosis,0.668,/results_in_domain/systems/B2/f1,value
+figure: fig2_camera_shift_diagnosis,0.903,/results_in_domain/systems/abl_pose/auprc_hi,value
+figure: fig2_camera_shift_diagnosis,0.193,/analyses/amendment3/calibration_sizes/in_domain/fold0/fraction,value
+figure: fig2_camera_shift_diagnosis,0.941,/results_camera/systems/A2/door_A/hi,value
+figure: fig2_camera_shift_diagnosis,0.662,/robustness/systems/B3/jitter_0.01/per_fold/2,value
+figure: fig2_camera_shift_diagnosis,0.946,/results_camera/channel_group_isolating_ablation/Rule engine/door_B2,value
+figure: fig2_camera_shift_diagnosis,0.749,/results_in_domain/systems/A1/auprc_lo,value
+figure: fig2_camera_shift_diagnosis,0.898,/results_in_domain/systems/B5_mb_frozen/auprc_hi,value
+figure: fig2_camera_shift_diagnosis,0.902,/results_in_domain/systems/B6/auroc,value
+figure: fig2_camera_shift_diagnosis,0.727,/results_in_domain/systems/B4/auprc_lo,value
+figure: fig2_camera_shift_diagnosis,0.720,/results_camera/systems/B3/mevo_A/auprc,value
+figure: fig2_camera_shift_diagnosis,0.1,/dataset/per_camera/mevo_B/high_share,value
+figure: fig2_camera_shift_diagnosis,0.2,/dataset/high_share,value
+figure: fig3_in_domain_and_transfer,0.794,/results_in_domain/systems/B0/auprc,value
+figure: fig3_in_domain_and_transfer,0.831,/results_in_domain/systems/B3/auprc,value
+figure: fig3_in_domain_and_transfer,0.831,/results_in_domain/systems/B3/auprc,value
+figure: fig3_in_domain_and_transfer,0.821,/results_in_domain/systems/B5_mb_ft/auprc_hi,value
+figure: fig3_in_domain_and_transfer,0.815,/results_in_domain/systems/B4/auprc_mean,value
+figure: fig3_in_domain_and_transfer,0.2,/dataset/high_share,value
+figure: fig4_conformal_deferral,0.125,/results_in_domain/systems/abl_nokp/auprc_sd,value
+figure: fig4_conformal_deferral,90,/model/recall_target,percent
+figure: fig4_conformal_deferral,0.098,/results_in_domain/systems/A4/auprc_sd,value
+figure: fig4_conformal_deferral,0.122,/results_in_domain/systems/B0/auprc_sd,value
+figure: fig4_conformal_deferral,0.2,/dataset/high_share,value
+figure: fig4_conformal_deferral,0.90,/model/recall_target,value
+figure: fig4_conformal_deferral,0.86,/model/per_fold/fold3/n_params,millions
+figure: fig4_conformal_deferral,0.51,/results_in_domain/systems/B0/precision,value
+figure: fig5_robustness_and_subgroups,0.60,/perception/mask_ap_test_folder,value
+figure: fig5_robustness_and_subgroups,0.65,/perception/contact/per_camera_dev_ge3/mevo_A,value
+figure: fig5_robustness_and_subgroups,0.90,/model/recall_target,value
+figure: fig5_robustness_and_subgroups,0.2,/dataset/high_share,value
+figure: fig5_robustness_and_subgroups,0.514,/results_fixed_test/systems/B3/auprc,value
+figure: fig5_robustness_and_subgroups,73,/dataset/per_camera/door_B2/high,value
+figure: fig5_robustness_and_subgroups,0.932,/results_camera/systems/B3/door_B2/lo,value
+figure: fig5_robustness_and_subgroups,371,/dataset/per_camera/door_B2/units,value
+figure: fig5_robustness_and_subgroups,73,/dataset/per_camera/door_B2/high,value
+figure: fig5_robustness_and_subgroups,0.779,/results_in_domain/systems/B5_mb_frozen/auprc_lo,value
+figure: fig5_robustness_and_subgroups,560,/dataset/per_camera/mevo_B/units,value
+figure: fig5_robustness_and_subgroups,60,/dataset/sequences,value
+figure: fig5_robustness_and_subgroups,0.823,/results_in_domain/systems/B5_mb_ft/auprc_mean,value
+figure: fig5_robustness_and_subgroups,0.931,/results_in_domain/systems/B5_tcn/auroc,value
+figure: fig5_robustness_and_subgroups,0.654,/perception/contact/per_camera_dev_ge3/mevo_A,value
+figure: fig5_robustness_and_subgroups,72,/perception/keypoint_ap_grouped_mean,percent
+figure: fig5_robustness_and_subgroups,0.844,/results_in_domain/systems/B0/recall,value
+figure: fig5_robustness_and_subgroups,0.779,/results_in_domain/systems/B5_mb_frozen/auprc_lo,value
+figure: fig5_robustness_and_subgroups,560,/dataset/per_camera/mevo_B/units,value
+figure: fig5_robustness_and_subgroups,60,/dataset/sequences,value
+figure: fig6_episode_attention_trace,31,/dataset/clip_frames,value
+figure: fig6_episode_attention_trace,31,/dataset/clip_frames,value
+figure: fig6_episode_attention_trace,0.50,/perception/contact/per_camera_dev_ge3/door_B2,value
+figure: fig6_episode_attention_trace,0.712,/results_in_domain/systems/B0/auprc_lo,value

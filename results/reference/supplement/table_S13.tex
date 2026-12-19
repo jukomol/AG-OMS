@@ -1,0 +1,45 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{2.4pt}
+\caption{Block-grouped five-fold cross-validation on the development pool (corrected runs): all systems, pre-specified contrasts, ablations and exploratory baselines.}
+\label{cvfull}
+
+\begin{tabular}{@{}llccclcc@{}}
+\toprule
+System & \shortstack[l]{Area under the precision--recall\\curve, pooled [95\,\% CI]} & \shortstack{Whole climbs:\\PR-AUC / AUROC} & \shortstack{AUROC\\(all)} & \shortstack{Recall / precision /\\F1 at $\theta$} & \shortstack[l]{$\Delta$ vs temporal model\\{}[95\,\% CI]} & \shortstack{$p$ (corr.\\$t$)} & Holm $p$\\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Comparison systems}}\\
+Rule engine (deterministic, no training) & 0.794 [0.712, 0.840] & 0.894 / 0.883 & 0.895 & 0.844 / 0.507 / 0.633 & $-$0.039 [$-$0.091, $-$0.017] & 0.021 & 0.250 (post hoc)\\
+Gradient boosting on summary features & 0.831 [0.754, 0.874] & 0.935 / 0.921 & 0.933 & 0.878 / 0.480 / 0.621 & $-$0.002 [$-$0.058, +0.029] & 0.926 & 1.000\\
+Single-task episode Transformer, retrained & 0.851 [0.801, 0.904] & 0.922 / 0.933 & 0.938 & 0.828 / 0.559 / 0.668 & +0.018 [$-$0.009, +0.048] & 0.592 & 1.000\\
+Temporal encoder with mean pooling & 0.793 [0.727, 0.844] & 0.904 / 0.883 & 0.890 & 0.772 / 0.604 / 0.678 & $-$0.039 [$-$0.100, $-$0.001] & 0.333 & 1.000 (post hoc)\\
+\multicolumn{8}{@{}l}{\textit{Temporal model and its pretrained variant}}\\
+Temporal model & 0.833 [0.783, 0.891] & 0.921 / 0.905 & 0.896 & 0.831 / 0.629 / 0.716 &  &  & \\
+Temporal model with self-supervised pretraining & 0.825 [0.788, 0.880] & 0.893 / 0.887 & 0.902 & 0.838 / 0.539 / 0.656 & $-$0.008 [$-$0.028, +0.026] & 0.660 & 1.000\\
+\multicolumn{8}{@{}l}{\textit{Temporal model with one encoder family in every fold (exploratory)}}\\
+Temporal convolution in every fold & 0.844 [0.794, 0.897] &  & 0.931 & 0.825 / 0.614 / 0.704 & +0.011 [$-$0.007, +0.025] & 0.958 & exploratory\\
+Gated recurrent unit in every fold & 0.819 [0.747, 0.870] &  & 0.907 & 0.816 / 0.687 / 0.746 & $-$0.014 [$-$0.065, +0.015] & 0.551 & exploratory\\
+Transformer in every fold & 0.813 [0.758, 0.882] &  & 0.900 & 0.825 / 0.584 / 0.684 & $-$0.020 [$-$0.082, +0.020] & 0.852 & exploratory\\
+\multicolumn{8}{@{}l}{\textit{Ablations of the temporal model (exploratory)}}\\
+Without attention pooling & 0.803 [0.737, 0.850] &  & 0.882 & 0.819 / 0.528 / 0.642 & $-$0.030 [$-$0.086, $-$0.005] & 0.222 & exploratory\\
+Without auxiliary heads & 0.814 [0.757, 0.870] &  & 0.913 & 0.844 / 0.526 / 0.648 & $-$0.019 [$-$0.063, +0.015] & 0.874 & exploratory\\
+Without rule-engine channels & 0.797 [0.716, 0.851] &  & 0.907 & 0.841 / 0.487 / 0.617 & $-$0.035 [$-$0.101, +0.005] & 0.886 & exploratory\\
+Without contact and rule-engine channels & 0.846 [0.807, 0.903] &  & 0.929 & 0.887 / 0.519 / 0.655 & +0.013 [$-$0.016, +0.039] & 0.761 & exploratory\\
+Without raw keypoint channels & 0.805 [0.716, 0.857] &  & 0.886 & 0.853 / 0.542 / 0.663 & $-$0.028 [$-$0.085, $-$0.002] & 0.617 & exploratory\\
+\multicolumn{8}{@{}l}{\textit{Temporal model with a large pretrained motion encoder (exploratory)}}\\
+Frozen MotionBERT encoder & 0.812 [0.779, 0.898] &  & 0.900 & 0.869 / 0.465 / 0.606 & $-$0.021 [$-$0.039, +0.044] & 0.538 & exploratory\\
+Fine-tuned MotionBERT encoder & 0.781 [0.705, 0.821] &  & 0.883 & 0.866 / 0.459 / 0.600 & $-$0.052 [$-$0.101, $-$0.028] & 0.361 & exploratory\\
+\multicolumn{8}{@{}l}{\textit{Camera-adaptation variants of the temporal model: in-domain cost}}\\
+Per-camera normalization & 0.801 [0.749, 0.875] &  & 0.886 & 0.825 / 0.439 / 0.573 & $-$0.031 [$-$0.056, +0.005] & 0.479 & 1.000\\
+Per-camera normalization, pose channels only & 0.845 [0.791, 0.906] &  & 0.902 & 0.841 / 0.574 / 0.682 & +0.012 [$-$0.011, +0.052] & 0.761 & 1.000\\
+Camera-mixing augmentation & 0.830 [0.760, 0.874] &  & 0.919 & 0.841 / 0.563 / 0.674 & $-$0.003 [$-$0.045, +0.023] & 0.812 & 1.000\\
+Within-clip normalization & 0.822 [0.786, 0.872] &  & 0.896 & 0.819 / 0.537 / 0.649 & $-$0.011 [$-$0.031, +0.013] & 0.799 & 1.000\\
+Pose-only normalization and camera mixing & 0.793 [0.667, 0.854] &  & 0.880 & 0.844 / 0.527 / 0.649 & $-$0.040 [$-$0.152, $-$0.006] & 0.290 & 1.000\\
+Without quality channels (post hoc) & 0.828 [0.789, 0.899] &  & 0.903 & 0.800 / 0.668 / 0.728 & $-$0.005 [$-$0.030, +0.031] & 0.899 & 1.000\\
+With clipped inputs (post hoc) & 0.842 [0.796, 0.899] &  & 0.904 & 0.834 / 0.567 / 0.675 & +0.010 [+0.002, +0.024] & 0.084 & 0.844\\
+\multicolumn{8}{@{}l}{\textit{Keypoint-only baselines (exploratory, post hoc)}}\\
+Temporal model, keypoint channels only & 0.786 [0.741, 0.879] &  & 0.894 & 0.844 / 0.527 / 0.649 & $-$0.047 [$-$0.102, +0.023] & 0.616 & exploratory\\
+Gradient boosting on keypoint summaries & 0.742 [0.642, 0.875] &  & 0.924 & 0.922 / 0.410 / 0.567 & $-$0.090 [$-$0.208, +0.034] & 0.738 & exploratory\\
+\bottomrule
+\end{tabular}
+\begin{minipage}{0.98\textwidth}\vspace{2pt}\scriptsize Corrected runs (third amendment: indicator flags unstandardized, searched configuration in every fold, seeded training); the rule engine and gradient boosting do not use the neural input coding and are unchanged. Development pool: 1,823 units, 320 high risk, 39 cross-camera time blocks separated by gaps of at least 10 s, five folds, three seeds; pooled values of the first seed with 2,000-resample cluster-bootstrap intervals over blocks; whole climbs only: the 94 climbs of the pool (44 high risk, no-skill level 0.468, so their PR-AUC is high by construction; labeled on the dashboard, unlike the clips), post hoc; operating point at the threshold frozen on inner validation for a 0.90 recall target. $\Delta$ = this system minus the temporal model for every row (rule engine and mean pooling: post hoc paired bootstrap and corrected t-test, Holm-adjusted after adding both contrasts to the family of ten; every other Holm p is adjusted within the family of ten); tests are two-sided; the pre-specified family carries the Nadeau–Bengio corrected resampled t-test and Holm-corrected p, exploratory rows are uncorrected. Episode Transformer of the last development stage as trained, on the 94 development-pool climbs its own folds had predicted: 0.929 [0.869, 0.974]; retrained Transformer minus as trained on those climbs $-$0.007 [$-$0.041, +0.093]. Friedman test across the six main systems: p < 0.001 on fold-and-seed values; on the five fold means p = 0.023 and no pair is separable. The conformal analysis (Table 3 of the main text; Supplementary Table \ref{deffull}) uses separate runs of the temporal model trained without the conformal calibration blocks (pooled 0.779). Original-analysis values for every row except the post hoc keypoint-only baselines: Supplementary Table \ref{orig}. The Holm family of ten holds the eight pre-specified contrasts with Holm p and the two post hoc input variants; without the latter no pre-specified conclusion changes (smallest raw p 0.290); the comparison with the earlier Transformer as trained (94 climbs) was tested by paired bootstrap only. AUROC: area under the receiver operating characteristic curve (all: all units); CI: confidence interval; $\theta$: threshold frozen on inner validation; F1: harmonic mean of recall and precision.\end{minipage}
+\end{table*}

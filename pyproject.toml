@@ -1,0 +1,58 @@
+[project]
+name = "cabaccess"
+version = "1.0.0"
+description = "Geometric pose-feature pipeline for tractor cab-access safety monitoring: feature layer, rule engine, scorers, evaluation and figures."
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = "==3.12.*"
+authors = [{ name = "Jahir Uddin" }, { name = "Bethany Lowndes" }, { name = "Aaron Yoder" }]
+dependencies = [
+  "numpy==2.5.4",
+  "pandas==3.0.6",
+  "pyarrow==25.0.1",
+  "scipy==1.18.1",
+  "scikit-learn==1.9.1",
+  "lightgbm==4.7.0",
+  "optuna==5.0.0",
+  "torch==2.11.0",
+  "matplotlib==3.11.2",
+  "pyyaml==6.0.3",
+  "pydantic==2.14.1",
+  "pycocotools==2.0.11",
+  "opencv-python-headless==5.0.0.93",
+  "pillow==12.3.0",
+  "tabulate==0.10.0",
+]
+
+[project.urls]
+Repository = "https://github.com/jukomol/AG-OMS"
+
+[project.optional-dependencies]
+# Perception on video (YOLO11, ViTPose++, YOLO-World) and its fine-tuning; not needed for the sample data or the
+# paper's tables and figures. Ultralytics is licensed under AGPL-3.0.
+perception = [
+  "ultralytics==8.4.174",
+  "transformers==5.19.0",
+  "safetensors==0.8.0",
+  "huggingface-hub==1.33.0",
+  "albumentations==2.0.8",
+]
+
+[dependency-groups]
+dev = ["pytest==9.1.1"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cabaccess"]
+
+[tool.uv]
+# Ultralytics requires opencv-python; the headless build is used instead.
+override-dependencies = ["opencv-python ; python_version < '0'"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

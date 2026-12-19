@@ -1,0 +1,22 @@
+\begin{table}[h!]
+\centering\tiny
+\caption{Input-scale diagnostics per training split: channels whose largest |z| on the scored set exceeded 10 under the original coding}\label{z}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Split & Channels > 10 & Largest three (original) & Mask-availability flag & Largest |z|, corrected & Dropped (corrected)\\
+\midrule
+fold 1 & 43 & RF\_speed 51.7; LF\_speed 51.3; kp\_l\_eye\_x 41.1 & $\leq$ 10 & 51.7 & none\\
+fold 2 & 21 & RF\_speed 51.9; LF\_speed 46.6; kp\_l\_eye\_x 35.8 & $\leq$ 10 & 51.9 & none\\
+fold 3 & 37 & LF\_speed 35.9; v\_img\_bh 34.4; kp\_nose\_y 32.2 & $\leq$ 10 & 35.9 & none\\
+fold 4 & 35 & kp\_r\_eye\_x 45; kp\_nose\_x 42.7; kp\_l\_eye\_x 40 & $\leq$ 10 & 45.0 & none\\
+fold 5 & 45 & kp\_r\_kn\_x 130; kp\_r\_an\_x 90.2; kp\_l\_wr\_y 78.7 & $\leq$ 10 & 129.9 & none\\
+held out: tractor A door camera & 40 & kp\_r\_eye\_x 47.1; kp\_nose\_x 45.1; kp\_l\_eye\_x 42 & $\leq$ 10 & 47.1 & none\\
+held out: tractor B door camera & 34 & kp\_l\_ear\_x 51.1; a\_axis\_bh 45.5; v\_axis\_bh 39.6 & $\leq$ 10 & 51.1 & none\\
+held out: tractor A in-cab camera & 32 & LF\_speed 36.7; kp\_r\_kn\_x 28.9; kp\_r\_an\_x 27.9 & $\leq$ 10 & 36.7 & none\\
+held out: tractor B in-cab camera & 45 & masks\_reliable 1e+06; kp\_r\_kn\_x 126; kp\_r\_an\_x 119 & 1e+06 & 126.2 & none\\
+trained on A & 47 & masks\_reliable 1e+06; kp\_r\_kn\_x 131; kp\_r\_an\_x 111 & 1e+06 & 131.0 & none\\
+trained on B & 47 & kp\_r\_eye\_x 38.9; kp\_nose\_x 37.5; kp\_l\_eye\_x 34.4 & $\leq$ 10 & 38.9 & none\\
+\bottomrule
+\end{tabular}
+\\[2pt]\begin{minipage}{0.95\textwidth}\scriptsize Statistics fitted on each split's inner training part. Under the original coding every channel was coded as (x $-$ μ)/(σ + 10$^{-6}$); the mask-availability flag is constant in the training data of the held-out tractor B in-cab split and of the split trained on tractor A, so it codes to about $-$1,000,000. Heavy-tailed keypoint and speed channels reach |z| of 30 to 130 under both codings; this is genuine shift, not the defect. Channel names: kp\textbackslash{}\_<joint>\textbackslash{}\_x, keypoint x coordinate (l/r: left/right; kn: knee; an: ankle); RF/LF\textbackslash{}\_speed, right/left foot speed; masks\textbackslash{}\_reliable, the mask-availability flag.\end{minipage}
+\end{table}
